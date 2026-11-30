@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101923">
+<title>EDGE AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101923;color:#f4f7fa;font-family:Arial,sans-serif;padding:18px}
+header{display:flex;justify-content:space-between;align-items:center}
+h1{color:#50d6a0;margin:8px 0;font-size:28px}
+h2{font-size:19px}
+small,.muted{color:#a8b6c4}
+.card{background:#1c2b38;border:1px solid #304453;padding:17px;border-radius:16px;margin:16px 0}
+.big{font-size:42px;color:#50d6a0;font-weight:bold;margin:10px 0}
+input,select{width:100%;padding:14px;margin:7px 0;background:#101923;color:white;border:1px solid #45596a;border-radius:9px;font-size:16px}
+button{width:100%;padding:14px;background:#50d6a0;color:#102019;border:0;border-radius:9px;font-size:15px;font-weight:bold;margin:7px 0}
+.secondary{background:#344957;color:white}
+.leg{padding:12px 0;border-bottom:1px solid #405260}
+.tag{display:inline-block;background:#284c40;color:#7de5b7;padding:6px 10px;border-radius:20px;font-size:12px}
+.row{display:flex;justify-content:space-between;gap:10px}
+</style>
+</head>
+<body>
+
+<header>
+<div>
+<h1>EDGE AI</h1>
+<small>PERSONAL SPORTS RESEARCH</small>
+</div>
+<span class="tag">PRIVATE PROJECT</span>
+</header>
+
+<div class="card">
+<small>YOUR DAILY MULTI</small>
+<div class="big" id="total">1.00</div>
+<small>COMBINED DECIMAL ODDS</small>
+<h2 id="status">NO MULTI ENTERED</h2>
+<p class="muted">Target combined odds: 1.80–2.20</p>
+<p class="muted">Live research is not connected yet. No selections are being recommended automatically.</p>
+</div>
+
+<div class="card">
+<h2>Build your multi</h2>
+<input id="sport" placeholder="Sport e.g. Football">
+<input id="event" placeholder="Match or event">
+<input id="market" placeholder="Market e.g. Over 0.5 goals">
+<input id="odds" type="number" min="1.01" step="0.01" placeholder="Decimal odds e.g. 1.35">
+<button onclick="addLeg()">ADD SELECTION</button>
+<div id="legs"></div>
+<button class="secondary" onclick="clearLegs()">CLEAR MULTI</button>
+</div>
+
+<div class="card">
+<h2>Multi probability calculator</h2>
+<p class="muted">Enter each leg's estimated probability as a percentage to calculate an illustrative combined probability. Estimates are not guarantees.</p>
+<div id="probabilities"></div>
+<div class="row">
+<strong>Combined estimate</strong>
+<strong id="probTotal">—</strong>
+</div>
+</div>
+
+<div class="card">
+<h2>17 doubles challenge</h2>
+<p class="muted">Practice tracker only. Starting balance $10.</p>
+<div class="big" id="bank">$10.00</div>
+<p id="step">Successful doubles: 0 / 17</p>
+<button onclick="win()">RECORD TEST WIN</button>
+<button class="secondary" onclick="resetChallenge()">RESET CHALLENGE</button>
+<p class="muted">A real loss would end an all-in progression. This tracker does not place bets.</p>
+</div>
+
+<div class="card">
+<h2>Research engine</h2>
+<div class="row"><span>Sportsbook odds</span><span>Not connected</span></div>
+<div class="row"><span>Live fixtures</span><span>Not connected</span></div>
+<div class="row"><span>Team news</span><span>Not connected</span></div>
+<div class="row"><span>Automatic research</span><span>Not connected</span></div>
+<div class="row"><span>Daily report</span><span>Not connected</span></div>
+</div>
+
+<footer class="muted">
+EDGE AI · Personal research dashboard · No automatic betting.
+</footer>
+
+<script>
+let legs=JSON.parse(localStorage.getItem("edgeLegs")||"[]");
+let step=Number(localStorage.getItem("edgeStep")||0);
+
+function save(){
+ localStorage.setItem("edgeLegs",JSON.stringify(legs));
+ localStorage.setItem("edgeStep",step);
+}
+
+function draw(){
+ let total=legs.reduce((a,l)=>a*l.odds,1);
+ document.getElementById("total").textContent=total.toFixed(2);
+ document.getElementById("status").textContent=
+ legs.length===0?"NO MULTI ENTERED":
+ total>=1.8&&total<=2.2?"TARGET ODDS REACHED":"BUILDING MULTI";
+
+ document.getElementById("legs").innerHTML=legs.map((l,i)=>
+ '<div class="leg"><b>'+escapeText(l.event)+'</b><br>'+
+ '<small>'+escapeText(l.sport)+' · '+escapeText(l.market)+'</small><br>'+
+ 'Odds: '+l.odds.toFixed(2)+
+ '<button class="secondary" onclick="removeLeg('+i+')">REMOVE</button></div>'
+ ).join("");
+
+ document.getElementById("probabilities").innerHTML=legs.map((l,i)=>
+ '<div><small>'+escapeText(l.event)+'</small>'+
+ '<input type="number" min="1" max="99" step="1" placeholder="Estimated chance %" id="p'+i+'" oninput="calcProb()"></div>'
+ ).join("");
+
+ document.getElementById("bank").textContent=
+ "$"+(10*Math.pow(2,step)).toLocaleString("en-AU",{maximumFractionDigits:2});
+ document.getElementById("step").textContent="Successful doubles: "+step+" / 17";
+ save();
+ calcProb();
+}
+
+function escapeText(s){
+ return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+function addLeg(){
+ let sport=document.getElementById("sport").value.trim();
+ let event=document.getElementById("event").value.trim();
+ let market=document.getElementById("market").value.trim();
+ let odds=Number(document.getElementById("odds").value);
+ if(!sport||!event||!market||odds<=1){
+ alert("Enter the sport, event, market and valid odds above 1.00.");return;
+ }
+ legs.push({sport,event,market,odds});
+ ["sport","event","market","odds"].forEach(id=>document.getElementById(id).value="");
+ draw();
+}
+
+function removeLeg(i){legs.splice(i,1);draw()}
+function clearLegs(){if(confirm("Clear all selections?")){legs=[];draw()}}
+
+function calcProb(){
+ let values=legs.map((l,i)=>Number(document.getElementById("p"+i)?.value));
+ let out=document.getElementById("probTotal");
+ if(!legs.length||values.some(v=>!v||v<=0||v>100)){out.textContent="—";return}
+ let p=values.reduce((a,v)=>a*v/100,1)*100;
+ out.textContent=p.toFixed(2)+"% (assuming independent legs)";
+}
+
+function win(){
+ if(step<17){step++;draw()}
+}
+function resetChallenge(){
+ if(confirm("Reset the challenge tracker?")){step=0;draw()}
+}
+draw();
+</script>
+</body>
+</html>
