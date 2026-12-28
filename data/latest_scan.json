@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:35:06+11:00",
+  "generated_at": "2026-12-29T06:46:19+11:00",
   "provider": "Live2Sport public API",
   "sports_scanned": [
     "soccer",
@@ -12,24 +12,24 @@
     "rugby_league",
     "australian_football"
   ],
-  "event_count": 120,
+  "event_count": 132,
   "events": [
     {
       "sport": "soccer",
-      "event": "Difaa El Jadida vs Berkane",
-      "league": "Moroccan Botola",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
+      "event": "Porto vs Nacional",
+      "league": "Liga Portugal",
+      "kickoff_utc": "2026-12-28T20:45:00Z",
       "status": "prematch",
-      "home_team": "Difaa El Jadida",
-      "away_team": "Berkane",
+      "home_team": "Porto",
+      "away_team": "Nacional",
       "market_odds": {
-        "home": 4.29,
-        "draw": 3.13,
-        "away": 1.83,
+        "home": 1.1,
+        "draw": 10.14,
+        "away": 22.9,
         "implied_prob_pct": {
-          "home": 21.2,
-          "draw": 29.1,
-          "away": 49.7
+          "home": 86.5,
+          "draw": 9.4,
+          "away": 4.2
         }
       },
       "selection": null,
@@ -40,356 +40,449 @@
     },
     {
       "sport": "soccer",
-      "event": "Farense vs Portimonense",
-      "league": "Portuguese Liga 2",
-      "kickoff_utc": "2026-12-27T20:30:00Z",
+      "event": "Tru-Juice vs Molynes United",
+      "league": "Jamaica National Premier League",
+      "kickoff_utc": "2026-12-28T22:05:00Z",
       "status": "prematch",
-      "home_team": "Farense",
-      "away_team": "Portimonense",
+      "home_team": "Tru-Juice",
+      "away_team": "Molynes United",
       "market_odds": {
-        "home": 2.31,
-        "draw": 3.04,
-        "away": 3.11,
+        "home": 1.26,
+        "draw": 5.54,
+        "away": 8.29,
         "implied_prob_pct": {
-          "home": 40,
-          "draw": 30.4,
-          "away": 29.7
+          "home": 72.5,
+          "draw": 16.5,
+          "away": 11
         }
       },
-      "selection": "Farense",
-      "odds": 2.31,
-      "model_prob_pct": 43.7,
+      "selection": "Tru-Juice",
+      "odds": 1.26,
+      "model_prob_pct": 65.8,
       "model_pick": "home",
       "source": "Live2Sport"
     },
     {
       "sport": "soccer",
-      "event": "Aston Villa vs Green City",
-      "league": "Antigua and Barbuda FA Premier League",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Aston Villa",
-      "away_team": "Green City",
-      "market_odds": {
-        "home": 1.84,
-        "draw": 4.24,
-        "away": 3.36,
-        "implied_prob_pct": {
-          "home": 50.5,
-          "draw": 21.9,
-          "away": 27.6
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "Humble Lions vs Portmore United",
+      "event": "Arnett Gardens vs Cavalier",
       "league": "Jamaica National Premier League",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
       "status": "prematch",
-      "home_team": "Humble Lions",
-      "away_team": "Portmore United",
+      "home_team": "Arnett Gardens",
+      "away_team": "Cavalier",
       "market_odds": {
-        "home": 21.2,
-        "draw": 9.49,
-        "away": 1.06,
+        "home": 1.86,
+        "draw": 3.51,
+        "away": 3.6,
         "implied_prob_pct": {
-          "home": 4.3,
-          "draw": 9.6,
-          "away": 86.1
+          "home": 48.9,
+          "draw": 25.9,
+          "away": 25.2
         }
       },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "Mount Pleasant vs Dunbeholden",
-      "league": "Jamaica National Premier League",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Mount Pleasant",
-      "away_team": "Dunbeholden",
-      "market_odds": {
-        "home": 1.21,
-        "draw": 5.76,
-        "away": 10.28,
-        "implied_prob_pct": {
-          "home": 75.3,
-          "draw": 15.8,
-          "away": 8.9
-        }
-      },
-      "selection": "Mount Pleasant",
-      "odds": 1.21,
-      "model_prob_pct": 66.7,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "Chapelton Maroons vs Tivoli Gardens",
-      "league": "Jamaica National Premier League",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Chapelton Maroons",
-      "away_team": "Tivoli Gardens",
-      "market_odds": {
-        "home": 3.93,
-        "draw": 3.93,
-        "away": 1.7,
-        "implied_prob_pct": {
-          "home": 23.2,
-          "draw": 23.2,
-          "away": 53.6
-        }
-      },
-      "selection": "Tivoli Gardens",
-      "odds": 1.7,
-      "model_prob_pct": 49.3,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "Treasure Beach vs Waterhouse",
-      "league": "Jamaica National Premier League",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Treasure Beach",
-      "away_team": "Waterhouse",
-      "market_odds": {
-        "home": 11.63,
-        "draw": 8.76,
-        "away": 1.09,
-        "implied_prob_pct": {
-          "home": 7.7,
-          "draw": 10.2,
-          "away": 82.1
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "All Saints United vs Old Road",
-      "league": "Antigua and Barbuda FA Premier League",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "All Saints United",
-      "away_team": "Old Road",
-      "market_odds": {
-        "home": 2.03,
-        "draw": 3.87,
-        "away": 2.74,
-        "implied_prob_pct": {
-          "home": 44.1,
-          "draw": 23.2,
-          "away": 32.7
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "Central FC vs La Horquetta Rangers",
-      "league": "Trinidad and Tobago Premier League",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "Central FC",
-      "away_team": "La Horquetta Rangers",
-      "market_odds": {
-        "home": 1.49,
-        "draw": 4.14,
-        "away": 5.16,
-        "implied_prob_pct": {
-          "home": 60.7,
-          "draw": 21.8,
-          "away": 17.5
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "Garden Stars vs Grenades",
-      "league": "Antigua and Barbuda FA Premier League",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Garden Stars",
-      "away_team": "Grenades",
-      "market_odds": {
-        "home": 6.84,
-        "draw": 5.35,
-        "away": 1.29,
-        "implied_prob_pct": {
-          "home": 13.2,
-          "draw": 16.9,
-          "away": 69.9
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "Defence Force vs Police FC",
-      "league": "Trinidad and Tobago Premier League",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Defence Force",
-      "away_team": "Police FC",
-      "market_odds": {
-        "home": 2.06,
-        "draw": 3.48,
-        "away": 2.82,
-        "implied_prob_pct": {
-          "home": 43.1,
-          "draw": 25.5,
-          "away": 31.5
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "soccer",
-      "event": "Montego Bay United vs Racing United",
-      "league": "Jamaica National Premier League",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Montego Bay United",
-      "away_team": "Racing United",
-      "market_odds": {
-        "home": 1.28,
-        "draw": 5.32,
-        "away": 8.08,
-        "implied_prob_pct": {
-          "home": 71.5,
-          "draw": 17.2,
-          "away": 11.3
-        }
-      },
-      "selection": "Montego Bay United",
-      "odds": 1.28,
-      "model_prob_pct": 69.9,
+      "selection": "Arnett Gardens",
+      "odds": 1.86,
+      "model_prob_pct": 42.0,
       "model_pick": "home",
       "source": "Live2Sport"
     },
     {
       "sport": "basketball",
-      "event": "Houston Rockets vs Oklahoma City Thunder",
+      "event": "Toronto Raptors vs New Orleans Pelicans",
       "league": "NBA",
-      "kickoff_utc": "2026-12-27T20:30:00Z",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
       "status": "prematch",
-      "home_team": "Houston Rockets",
-      "away_team": "Oklahoma City Thunder",
+      "home_team": "Toronto Raptors",
+      "away_team": "New Orleans Pelicans",
+      "market_odds": {
+        "home": 1.56,
+        "draw": null,
+        "away": 2.5,
+        "implied_prob_pct": {
+          "home": 61.6,
+          "draw": null,
+          "away": 38.4
+        }
+      },
+      "selection": "Toronto Raptors",
+      "odds": 1.56,
+      "model_prob_pct": 67.3,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Boston Celtics vs Cleveland Cavaliers",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
+      "status": "prematch",
+      "home_team": "Boston Celtics",
+      "away_team": "Cleveland Cavaliers",
+      "market_odds": {
+        "home": 1.26,
+        "draw": null,
+        "away": 4.06,
+        "implied_prob_pct": {
+          "home": 76.3,
+          "draw": null,
+          "away": 23.7
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Phoenix Suns vs Golden State Warriors",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-29T02:00:00Z",
+      "status": "prematch",
+      "home_team": "Phoenix Suns",
+      "away_team": "Golden State Warriors",
+      "market_odds": {
+        "home": 1.27,
+        "draw": null,
+        "away": 3.9,
+        "implied_prob_pct": {
+          "home": 75.4,
+          "draw": null,
+          "away": 24.6
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Denver Nuggets vs Minnesota Timberwolves",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Denver Nuggets",
+      "away_team": "Minnesota Timberwolves",
+      "market_odds": {
+        "home": 1.46,
+        "draw": null,
+        "away": 2.81,
+        "implied_prob_pct": {
+          "home": 65.8,
+          "draw": null,
+          "away": 34.2
+        }
+      },
+      "selection": "Denver Nuggets",
+      "odds": 1.46,
+      "model_prob_pct": 66.2,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Grambling State Tigers vs CBS Ambassadors",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-28T20:00:00Z",
+      "status": "prematch",
+      "home_team": "Grambling State Tigers",
+      "away_team": "CBS Ambassadors",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Southern University Jaguars vs Southern University at New Orleans Knights",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-28T20:00:00Z",
+      "status": "prematch",
+      "home_team": "Southern University Jaguars",
+      "away_team": "Southern University at New Orleans Knights",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Winthrop Eagles vs Morris College Hornets",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-28T20:00:00Z",
+      "status": "prematch",
+      "home_team": "Winthrop Eagles",
+      "away_team": "Morris College Hornets",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Old Dominion Monarchs vs Charleston Southern Buccaneers",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "status": "prematch",
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "Charleston Southern Buccaneers",
+      "market_odds": {
+        "home": 1.11,
+        "draw": null,
+        "away": 6.38,
+        "implied_prob_pct": {
+          "home": 85.2,
+          "draw": null,
+          "away": 14.8
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Longwood Lancers vs Lynchburg Hornets",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "status": "prematch",
+      "home_team": "Longwood Lancers",
+      "away_team": "Lynchburg Hornets",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "North Carolina-Wilmington Seahawks vs Columbia College Koalas",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "status": "prematch",
+      "home_team": "North Carolina-Wilmington Seahawks",
+      "away_team": "Columbia College Koalas",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Portland Pilots vs Evergreen State Geoducks",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "status": "prematch",
+      "home_team": "Portland Pilots",
+      "away_team": "Evergreen State Geoducks",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Towson Tigers vs Johns Hopkins Blue Jays",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "Towson Tigers",
+      "away_team": "Johns Hopkins Blue Jays",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Kentucky Wildcats vs Gardner-Webb Runnin` Bulldogs",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Gardner-Webb Runnin` Bulldogs",
+      "market_odds": {
+        "home": 1.01,
+        "draw": null,
+        "away": 27.3,
+        "implied_prob_pct": {
+          "home": 96.4,
+          "draw": null,
+          "away": 3.6
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Ole Miss Rebels vs Jackson State Tigers",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Jackson State Tigers",
+      "market_odds": {
+        "home": 1.01,
+        "draw": null,
+        "away": 24.36,
+        "implied_prob_pct": {
+          "home": 96,
+          "draw": null,
+          "away": 4
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "High Point Panthers vs Pfeiffer Falcons",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "High Point Panthers",
+      "away_team": "Pfeiffer Falcons",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "James Madison Dukes vs Notre Dame of Maryland Gators",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "James Madison Dukes",
+      "away_team": "Notre Dame of Maryland Gators",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Presbyterian Blue Hose vs Columbia International Rams",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Presbyterian Blue Hose",
+      "away_team": "Columbia International Rams",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "South Alabama Jaguars vs University of Mobile Rams",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "South Alabama Jaguars",
+      "away_team": "University of Mobile Rams",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Mississippi State Bulldogs vs Campbell Fighting Camels",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
+      "status": "prematch",
+      "home_team": "Mississippi State Bulldogs",
+      "away_team": "Campbell Fighting Camels",
+      "market_odds": {
+        "home": 1.03,
+        "draw": null,
+        "away": 11.5,
+        "implied_prob_pct": {
+          "home": 91.8,
+          "draw": null,
+          "away": 8.2
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Texas Tech Red Raiders vs Mississippi Valley State Delta Devils",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
+      "status": "prematch",
+      "home_team": "Texas Tech Red Raiders",
+      "away_team": "Mississippi Valley State Delta Devils",
+      "market_odds": {
+        "home": 1.01,
+        "draw": null,
+        "away": 34.3,
+        "implied_prob_pct": {
+          "home": 97.1,
+          "draw": null,
+          "away": 2.9
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Central Arkansas Bears vs Stetson Mad Hatters",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
+      "status": "prematch",
+      "home_team": "Central Arkansas Bears",
+      "away_team": "Stetson Mad Hatters",
       "market_odds": {
         "home": 1.08,
         "draw": null,
-        "away": 8.46,
+        "away": 7.66,
         "implied_prob_pct": {
-          "home": 88.7,
+          "home": 87.6,
           "draw": null,
-          "away": 11.3
-        }
-      },
-      "selection": "Houston Rockets",
-      "odds": 1.08,
-      "model_prob_pct": 70.2,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Sacramento Kings vs Utah Jazz",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Sacramento Kings",
-      "away_team": "Utah Jazz",
-      "market_odds": {
-        "home": 2.18,
-        "draw": null,
-        "away": 1.73,
-        "implied_prob_pct": {
-          "home": 44.2,
-          "draw": null,
-          "away": 55.8
-        }
-      },
-      "selection": "Utah Jazz",
-      "odds": 1.73,
-      "model_prob_pct": 57.4,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Orlando Magic vs Milwaukee Bucks",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Orlando Magic",
-      "away_team": "Milwaukee Bucks",
-      "market_odds": {
-        "home": 1.31,
-        "draw": null,
-        "away": 3.64,
-        "implied_prob_pct": {
-          "home": 73.5,
-          "draw": null,
-          "away": 26.5
-        }
-      },
-      "selection": "Orlando Magic",
-      "odds": 1.31,
-      "model_prob_pct": 71.9,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Miami Heat vs Charlotte Hornets",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Miami Heat",
-      "away_team": "Charlotte Hornets",
-      "market_odds": {
-        "home": 1.25,
-        "draw": null,
-        "away": 4.18,
-        "implied_prob_pct": {
-          "home": 77,
-          "draw": null,
-          "away": 23
+          "away": 12.4
         }
       },
       "selection": null,
@@ -400,20 +493,35 @@
     },
     {
       "sport": "basketball",
-      "event": "New York Knicks vs Brooklyn Nets",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
+      "event": "Western Kentucky Hilltoppers vs Bethel TN Wildcats",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
       "status": "prematch",
-      "home_team": "New York Knicks",
-      "away_team": "Brooklyn Nets",
+      "home_team": "Western Kentucky Hilltoppers",
+      "away_team": "Bethel TN Wildcats",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "LSU Tigers vs Washington State Cougars",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
+      "status": "prematch",
+      "home_team": "LSU Tigers",
+      "away_team": "Washington State Cougars",
       "market_odds": {
-        "home": 1.19,
+        "home": 1.02,
         "draw": null,
-        "away": 4.83,
+        "away": 13.1,
         "implied_prob_pct": {
-          "home": 80.2,
+          "home": 92.8,
           "draw": null,
-          "away": 19.8
+          "away": 7.2
         }
       },
       "selection": null,
@@ -424,20 +532,44 @@
     },
     {
       "sport": "basketball",
-      "event": "Cleveland Cavaliers vs Washington Wizards",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
+      "event": "Oklahoma Sooners vs Louisiana-Monroe Warhawks",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
       "status": "prematch",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "Washington Wizards",
+      "home_team": "Oklahoma Sooners",
+      "away_team": "Louisiana-Monroe Warhawks",
+      "market_odds": {
+        "home": 1.01,
+        "draw": null,
+        "away": 22.36,
+        "implied_prob_pct": {
+          "home": 95.7,
+          "draw": null,
+          "away": 4.3
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Tarleton State Texans vs West Florida Argonauts",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
+      "status": "prematch",
+      "home_team": "Tarleton State Texans",
+      "away_team": "West Florida Argonauts",
       "market_odds": {
         "home": 1.24,
         "draw": null,
-        "away": 4.38,
+        "away": 3.93,
         "implied_prob_pct": {
-          "home": 77.9,
+          "home": 76,
           "draw": null,
-          "away": 22.1
+          "away": 24
         }
       },
       "selection": null,
@@ -448,64 +580,559 @@
     },
     {
       "sport": "basketball",
-      "event": "Detroit Pistons vs Portland Trail Blazers",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
+      "event": "Austin Peay Governors vs UT Southern Firehawks",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
       "status": "prematch",
-      "home_team": "Detroit Pistons",
-      "away_team": "Portland Trail Blazers",
-      "market_odds": {
-        "home": 1.72,
-        "draw": null,
-        "away": 2.17,
-        "implied_prob_pct": {
-          "home": 55.8,
-          "draw": null,
-          "away": 44.2
-        }
-      },
-      "selection": "Detroit Pistons",
-      "odds": 1.72,
-      "model_prob_pct": 61.6,
-      "model_pick": "home",
+      "home_team": "Austin Peay Governors",
+      "away_team": "UT Southern Firehawks",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
       "source": "Live2Sport"
     },
     {
       "sport": "basketball",
-      "event": "San Antonio Spurs vs Atlanta Hawks",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
+      "event": "Northern Arizona Lumberjacks vs Benedictine at Mesa RedHawks",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
       "status": "prematch",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Atlanta Hawks",
-      "market_odds": {
-        "home": 1.51,
-        "draw": null,
-        "away": 2.64,
-        "implied_prob_pct": {
-          "home": 63.6,
-          "draw": null,
-          "away": 36.4
-        }
-      },
-      "selection": "San Antonio Spurs",
-      "odds": 1.51,
-      "model_prob_pct": 67.2,
-      "model_pick": "home",
+      "home_team": "Northern Arizona Lumberjacks",
+      "away_team": "Benedictine at Mesa RedHawks",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
       "source": "Live2Sport"
     },
     {
       "sport": "basketball",
-      "event": "Denver Nuggets vs Indiana Pacers",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-28T01:00:00Z",
+      "event": "Southern Indiana Screaming Eagles vs Brescia Bearcats",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
       "status": "prematch",
-      "home_team": "Denver Nuggets",
-      "away_team": "Indiana Pacers",
+      "home_team": "Southern Indiana Screaming Eagles",
+      "away_team": "Brescia Bearcats",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Arizona Wildcats vs Incarnate Word Cardinals",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T02:00:00Z",
+      "status": "prematch",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Incarnate Word Cardinals",
       "market_odds": {
-        "home": 1.24,
+        "home": 1.01,
         "draw": null,
-        "away": 4.25,
+        "away": 34.36,
+        "implied_prob_pct": {
+          "home": 97.1,
+          "draw": null,
+          "away": 2.9
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Idaho State Bengals vs Northwest Indian Eagles",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T02:00:00Z",
+      "status": "prematch",
+      "home_team": "Idaho State Bengals",
+      "away_team": "Northwest Indian Eagles",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "UC Davis Aggies vs Pacific Union Pioneers",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T02:00:00Z",
+      "status": "prematch",
+      "home_team": "UC Davis Aggies",
+      "away_team": "Pacific Union Pioneers",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Washington Huskies vs Cornell Big Red",
+      "league": "NCAA College Basketball",
+      "kickoff_utc": "2026-12-29T03:00:00Z",
+      "status": "prematch",
+      "home_team": "Washington Huskies",
+      "away_team": "Cornell Big Red",
+      "market_odds": {
+        "home": 1.05,
+        "draw": null,
+        "away": 9.25,
+        "implied_prob_pct": {
+          "home": 89.8,
+          "draw": null,
+          "away": 10.2
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Georgia Bulldogs vs Georgia Southern Eagles",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T20:00:00Z",
+      "status": "prematch",
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Georgia Southern Eagles",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Kentucky Wildcats vs Kent State Golden Flashes",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T20:00:00Z",
+      "status": "prematch",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Kent State Golden Flashes",
+      "market_odds": {
+        "home": 1.01,
+        "draw": null,
+        "away": 10.5,
+        "implied_prob_pct": {
+          "home": 91.2,
+          "draw": null,
+          "away": 8.8
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Dartmouth Big Green vs Vermont Catamounts",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T21:00:00Z",
+      "status": "prematch",
+      "home_team": "Dartmouth Big Green",
+      "away_team": "Vermont Catamounts",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Mississippi State Bulldogs vs Jackson State Tigers",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T21:00:00Z",
+      "status": "prematch",
+      "home_team": "Mississippi State Bulldogs",
+      "away_team": "Jackson State Tigers",
+      "market_odds": {
+        "home": 1.01,
+        "draw": null,
+        "away": 10,
+        "implied_prob_pct": {
+          "home": 90.8,
+          "draw": null,
+          "away": 9.2
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "New Hampshire Wildcats vs Stonehill Skyhawks",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T21:00:00Z",
+      "status": "prematch",
+      "home_team": "New Hampshire Wildcats",
+      "away_team": "Stonehill Skyhawks",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Monmouth Hawks vs Cheyney Wolves",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "status": "prematch",
+      "home_team": "Monmouth Hawks",
+      "away_team": "Cheyney Wolves",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Stanford Cardinal vs Cal Poly Mustangs",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "status": "prematch",
+      "home_team": "Stanford Cardinal",
+      "away_team": "Cal Poly Mustangs",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Florida Gulf Coast Eagles vs New College of Florida Mighty Banyans",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T22:00:00Z",
+      "status": "prematch",
+      "home_team": "Florida Gulf Coast Eagles",
+      "away_team": "New College of Florida Mighty Banyans",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Unifacisa vs Basquete Cearense",
+      "league": "Brazilian NBB",
+      "kickoff_utc": "2026-12-28T22:30:00Z",
+      "status": "prematch",
+      "home_team": "Unifacisa",
+      "away_team": "Basquete Cearense",
+      "market_odds": {
+        "home": 1,
+        "draw": null,
+        "away": 15.25,
+        "implied_prob_pct": {
+          "home": 93.8,
+          "draw": null,
+          "away": 6.2
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Duke Blue Devils vs Syracuse Orange",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "Duke Blue Devils",
+      "away_team": "Syracuse Orange",
+      "market_odds": {
+        "home": 1.01,
+        "draw": null,
+        "away": 14.27,
+        "implied_prob_pct": {
+          "home": 93.4,
+          "draw": null,
+          "away": 6.6
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Jacksonville Dolphins vs Fort Lauderdale Eagles",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "Jacksonville Dolphins",
+      "away_team": "Fort Lauderdale Eagles",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "South Carolina Gamecocks vs Gardner Webb Runnin Bulldogs",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "South Carolina Gamecocks",
+      "away_team": "Gardner Webb Runnin Bulldogs",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Virginia Cavaliers vs Norfolk State Spartans",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "Virginia Cavaliers",
+      "away_team": "Norfolk State Spartans",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Auburn Tigers vs South Alabama Jaguars",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Auburn Tigers",
+      "away_team": "South Alabama Jaguars",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Clemson Tigers vs Kennesaw State Owls",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Clemson Tigers",
+      "away_team": "Kennesaw State Owls",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Cleveland State Vikings vs Defiance College Yellow Jackets",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Cleveland State Vikings",
+      "away_team": "Defiance College Yellow Jackets",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Miami FL Hurricanes vs Bethune-Cookman Wildcats",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Miami FL Hurricanes",
+      "away_team": "Bethune-Cookman Wildcats",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Pittsburgh Panthers vs Notre Dame Fighting Irish",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Notre Dame Fighting Irish",
+      "market_odds": {
+        "home": 13,
+        "draw": null,
+        "away": 1.02,
+        "implied_prob_pct": {
+          "home": 7.3,
+          "draw": null,
+          "away": 92.7
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Southeastern Louisiana Lions vs Louisiana Christian Lady Wildcats",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Southeastern Louisiana Lions",
+      "away_team": "Louisiana Christian Lady Wildcats",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "West Florida Argonauts vs Texas-Arlington Mavericks",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "West Florida Argonauts",
+      "away_team": "Texas-Arlington Mavericks",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Arkansas Razorbacks vs Louisiana-Monroe Warhawks",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
+      "status": "prematch",
+      "home_team": "Arkansas Razorbacks",
+      "away_team": "Louisiana-Monroe Warhawks",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Vanderbilt Commodores vs Arkansas-Little Rock Trojans",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
+      "status": "prematch",
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Arkansas-Little Rock Trojans",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "North Carolina Tar Heels vs North Carolina-Wilmington Seahawks",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
+      "status": "prematch",
+      "home_team": "North Carolina Tar Heels",
+      "away_team": "North Carolina-Wilmington Seahawks",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Texas Longhorns vs Harvard Crimson",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
+      "status": "prematch",
+      "home_team": "Texas Longhorns",
+      "away_team": "Harvard Crimson",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Santa Clara Broncos vs Dominican CA Penguins",
+      "league": "NCAA College Basketball Women",
+      "kickoff_utc": "2026-12-29T03:00:00Z",
+      "status": "prematch",
+      "home_team": "Santa Clara Broncos",
+      "away_team": "Dominican CA Penguins",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Ferro Carril Oeste vs San Lorenzo de Almagro",
+      "league": "Argentinian LNB",
+      "kickoff_utc": "2026-12-28T23:05:00Z",
+      "status": "prematch",
+      "home_team": "Ferro Carril Oeste",
+      "away_team": "San Lorenzo de Almagro",
+      "market_odds": {
+        "home": 1.2,
+        "draw": null,
+        "away": 4.11,
         "implied_prob_pct": {
           "home": 77.4,
           "draw": null,
@@ -520,44 +1147,20 @@
     },
     {
       "sport": "basketball",
-      "event": "Golden State Warriors vs Minnesota Timberwolves",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-28T01:30:00Z",
+      "event": "Racing de Chivilcoy vs Argentino",
+      "league": "Argentinian LNB",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
       "status": "prematch",
-      "home_team": "Golden State Warriors",
-      "away_team": "Minnesota Timberwolves",
+      "home_team": "Racing de Chivilcoy",
+      "away_team": "Argentino",
       "market_odds": {
-        "home": 2.03,
+        "home": 1.2,
         "draw": null,
-        "away": 1.83,
+        "away": 4.15,
         "implied_prob_pct": {
-          "home": 47.4,
+          "home": 77.6,
           "draw": null,
-          "away": 52.6
-        }
-      },
-      "selection": "Minnesota Timberwolves",
-      "odds": 1.83,
-      "model_prob_pct": 55.6,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Los Angeles Clippers vs Philadelphia 76ers",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-28T02:00:00Z",
-      "status": "prematch",
-      "home_team": "Los Angeles Clippers",
-      "away_team": "Philadelphia 76ers",
-      "market_odds": {
-        "home": 4,
-        "draw": null,
-        "away": 1.26,
-        "implied_prob_pct": {
-          "home": 24,
-          "draw": null,
-          "away": 76
+          "away": 22.4
         }
       },
       "selection": null,
@@ -568,183 +1171,84 @@
     },
     {
       "sport": "basketball",
-      "event": "Los Angeles Lakers vs Memphis Grizzlies",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-28T02:00:00Z",
-      "status": "prematch",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "Memphis Grizzlies",
-      "market_odds": {
-        "home": 1.74,
-        "draw": null,
-        "away": 2.14,
-        "implied_prob_pct": {
-          "home": 55.2,
-          "draw": null,
-          "away": 44.8
-        }
-      },
-      "selection": "Los Angeles Lakers",
-      "odds": 1.74,
-      "model_prob_pct": 56.6,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Barcelona vs Real Madrid",
-      "league": "Spanish ACB League",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Barcelona",
-      "away_team": "Real Madrid",
-      "market_odds": {
-        "home": 2.53,
-        "draw": null,
-        "away": 1.49,
-        "implied_prob_pct": {
-          "home": 37.1,
-          "draw": null,
-          "away": 62.9
-        }
-      },
-      "selection": "Real Madrid",
-      "odds": 1.49,
-      "model_prob_pct": 59.9,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "St. Louis Billikens vs Missouri Baptist Spartans",
-      "league": "NCAA College Basketball",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "St. Louis Billikens",
-      "away_team": "Missouri Baptist Spartans",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Sam Houston State Bearkats vs Our Lady Of The Lake Saints",
-      "league": "NCAA College Basketball",
-      "kickoff_utc": "2026-12-27T20:30:00Z",
-      "status": "prematch",
-      "home_team": "Sam Houston State Bearkats",
-      "away_team": "Our Lady Of The Lake Saints",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "George Mason Patriots vs McDaniel Green Terror",
-      "league": "NCAA College Basketball",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
-      "status": "prematch",
-      "home_team": "George Mason Patriots",
-      "away_team": "McDaniel Green Terror",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Minas vs Flamengo",
-      "league": "Brazilian NBB",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Minas",
-      "away_team": "Flamengo",
-      "market_odds": {
-        "home": 1.3,
-        "draw": null,
-        "away": 3.17,
-        "implied_prob_pct": {
-          "home": 70.9,
-          "draw": null,
-          "away": 29.1
-        }
-      },
-      "selection": "Minas",
-      "odds": 1.3,
-      "model_prob_pct": 64.7,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Mogi vs Pato",
-      "league": "Brazilian NBB",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Mogi",
-      "away_team": "Pato",
-      "market_odds": {
-        "home": 1.01,
-        "draw": null,
-        "away": 10.86,
-        "implied_prob_pct": {
-          "home": 91.5,
-          "draw": null,
-          "away": 8.5
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "LSU Tigers vs Alcorn State Braves",
-      "league": "NCAA College Basketball Women",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "LSU Tigers",
-      "away_team": "Alcorn State Braves",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Ole Miss Rebels vs Mississippi Valley State Delta Devils",
-      "league": "NCAA College Basketball Women",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Ole Miss Rebels",
-      "away_team": "Mississippi Valley State Delta Devils",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Grand Rapids Gold vs Osceola Magic",
+      "event": "Greensboro Swarm vs Windy City Bulls",
       "league": "NBA G-League",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
       "status": "prematch",
-      "home_team": "Grand Rapids Gold",
-      "away_team": "Osceola Magic",
+      "home_team": "Greensboro Swarm",
+      "away_team": "Windy City Bulls",
+      "market_odds": {
+        "home": 1.48,
+        "draw": null,
+        "away": 2.56,
+        "implied_prob_pct": {
+          "home": 63.4,
+          "draw": null,
+          "away": 36.6
+        }
+      },
+      "selection": "Windy City Bulls",
+      "odds": 2.56,
+      "model_prob_pct": 35.3,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Iowa Wolves vs Memphis Hustle",
+      "league": "NBA G-League",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
+      "status": "prematch",
+      "home_team": "Iowa Wolves",
+      "away_team": "Memphis Hustle",
+      "market_odds": {
+        "home": 1.44,
+        "draw": null,
+        "away": 2.7,
+        "implied_prob_pct": {
+          "home": 65.2,
+          "draw": null,
+          "away": 34.8
+        }
+      },
+      "selection": "Iowa Wolves",
+      "odds": 1.44,
+      "model_prob_pct": 66.4,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Oklahoma City Blue vs Salt Lake City Stars",
+      "league": "NBA G-League",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
+      "status": "prematch",
+      "home_team": "Oklahoma City Blue",
+      "away_team": "Salt Lake City Stars",
+      "market_odds": {
+        "home": 3.42,
+        "draw": null,
+        "away": 1.29,
+        "implied_prob_pct": {
+          "home": 27.4,
+          "draw": null,
+          "away": 72.6
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "Texas Legends vs Stockton Kings",
+      "league": "NBA G-League",
+      "kickoff_utc": "2026-12-29T01:00:00Z",
+      "status": "prematch",
+      "home_team": "Texas Legends",
+      "away_team": "Stockton Kings",
       "market_odds": {
         "home": 2.11,
         "draw": null,
@@ -755,1625 +1259,284 @@
           "away": 55.5
         }
       },
-      "selection": "Osceola Magic",
+      "selection": "Stockton Kings",
       "odds": 1.69,
-      "model_prob_pct": 56.0,
+      "model_prob_pct": 56.4,
       "model_pick": "away",
       "source": "Live2Sport"
     },
     {
       "sport": "basketball",
-      "event": "Delaware Blue Coats vs Wisconsin Herd",
-      "league": "NBA G-League",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
+      "event": "Atlético Platense vs Boca Juniors",
+      "league": "Argentinian LNB",
+      "kickoff_utc": "2026-12-29T01:05:00Z",
       "status": "prematch",
-      "home_team": "Delaware Blue Coats",
-      "away_team": "Wisconsin Herd",
+      "home_team": "Atlético Platense",
+      "away_team": "Boca Juniors",
       "market_odds": {
-        "home": 1.69,
+        "home": 1.85,
+        "draw": null,
+        "away": 1.85,
+        "implied_prob_pct": {
+          "home": 50,
+          "draw": null,
+          "away": 50
+        }
+      },
+      "selection": "Atlético Platense",
+      "odds": 1.85,
+      "model_prob_pct": 54.8,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "basketball",
+      "event": "San Diego Clippers vs Coachella Valley Lakers",
+      "league": "NBA G-League",
+      "kickoff_utc": "2026-12-29T03:00:00Z",
+      "status": "prematch",
+      "home_team": "San Diego Clippers",
+      "away_team": "Coachella Valley Lakers",
+      "market_odds": {
+        "home": 1.71,
+        "draw": null,
+        "away": 2.07,
+        "implied_prob_pct": {
+          "home": 54.8,
+          "draw": null,
+          "away": 45.2
+        }
+      },
+      "selection": "San Diego Clippers",
+      "odds": 1.71,
+      "model_prob_pct": 56.4,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "tennis",
+      "event": "Tin Chen vs Mukund Sasikumar",
+      "league": "ITF Tournaments",
+      "kickoff_utc": "2026-12-29T01:30:00Z",
+      "status": "prematch",
+      "home_team": "Tin Chen",
+      "away_team": "Mukund Sasikumar",
+      "market_odds": {
+        "home": 4.34,
+        "draw": null,
+        "away": 1.17,
+        "implied_prob_pct": {
+          "home": 21.2,
+          "draw": null,
+          "away": 78.8
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "tennis",
+      "event": "Aaron Funk vs Sam Ryan Ziegann",
+      "league": "ITF Tournaments",
+      "kickoff_utc": "2026-12-29T01:30:00Z",
+      "status": "prematch",
+      "home_team": "Aaron Funk",
+      "away_team": "Sam Ryan Ziegann",
+      "market_odds": {
+        "home": 1.65,
         "draw": null,
         "away": 2.11,
         "implied_prob_pct": {
-          "home": 55.5,
+          "home": 56.1,
           "draw": null,
-          "away": 44.5
-        }
-      },
-      "selection": "Delaware Blue Coats",
-      "odds": 1.69,
-      "model_prob_pct": 56.6,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Austin Spurs vs Stockton Kings",
-      "league": "NBA G-League",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
-      "status": "prematch",
-      "home_team": "Austin Spurs",
-      "away_team": "Stockton Kings",
-      "market_odds": {
-        "home": 1.38,
-        "draw": null,
-        "away": 2.94,
-        "implied_prob_pct": {
-          "home": 68.1,
-          "draw": null,
-          "away": 31.9
-        }
-      },
-      "selection": "Stockton Kings",
-      "odds": 2.94,
-      "model_prob_pct": 32.0,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Iowa Wolves vs Memphis Hustle",
-      "league": "NBA G-League",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
-      "status": "prematch",
-      "home_team": "Iowa Wolves",
-      "away_team": "Memphis Hustle",
-      "market_odds": {
-        "home": 1.74,
-        "draw": null,
-        "away": 2.01,
-        "implied_prob_pct": {
-          "home": 53.6,
-          "draw": null,
-          "away": 46.4
-        }
-      },
-      "selection": "Iowa Wolves",
-      "odds": 1.74,
-      "model_prob_pct": 55.5,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Capitanes de Ciudad de México vs Valley Suns",
-      "league": "NBA G-League",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "Capitanes de Ciudad de México",
-      "away_team": "Valley Suns",
-      "market_odds": {
-        "home": 1.63,
-        "draw": null,
-        "away": 2.22,
-        "implied_prob_pct": {
-          "home": 57.7,
-          "draw": null,
-          "away": 42.3
-        }
-      },
-      "selection": "Capitanes de Ciudad de México",
-      "odds": 1.63,
-      "model_prob_pct": 59.6,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Greensboro Swarm vs Laketown Squadron",
-      "league": "NBA G-League",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Greensboro Swarm",
-      "away_team": "Laketown Squadron",
-      "market_odds": {
-        "home": 1.42,
-        "draw": null,
-        "away": 2.78,
-        "implied_prob_pct": {
-          "home": 66.2,
-          "draw": null,
-          "away": 33.8
-        }
-      },
-      "selection": "Greensboro Swarm",
-      "odds": 1.42,
-      "model_prob_pct": 67.0,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Leones de Quilpue vs Deportivo Valdivia",
-      "league": "Chilean LNB",
-      "kickoff_utc": "2026-12-27T23:30:00Z",
-      "status": "prematch",
-      "home_team": "Leones de Quilpue",
-      "away_team": "Deportivo Valdivia",
-      "market_odds": {
-        "home": 1.92,
-        "draw": null,
-        "away": 1.73,
-        "implied_prob_pct": {
-          "home": 47.4,
-          "draw": null,
-          "away": 52.6
-        }
-      },
-      "selection": "Leones de Quilpue",
-      "odds": 1.92,
-      "model_prob_pct": 49.6,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Independiente de Oliva vs Atenas",
-      "league": "Argentinian LNB",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Independiente de Oliva",
-      "away_team": "Atenas",
-      "market_odds": {
-        "home": 1.74,
-        "draw": null,
-        "away": 2,
-        "implied_prob_pct": {
-          "home": 53.5,
-          "draw": null,
-          "away": 46.5
-        }
-      },
-      "selection": "Atenas",
-      "odds": 2.0,
-      "model_prob_pct": 54.5,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Oberá TC vs Regatas Corrientes",
-      "league": "Argentinian LNB",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Oberá TC",
-      "away_team": "Regatas Corrientes",
-      "market_odds": {
-        "home": 1.44,
-        "draw": null,
-        "away": 2.61,
-        "implied_prob_pct": {
-          "home": 64.4,
-          "draw": null,
-          "away": 35.6
-        }
-      },
-      "selection": "Oberá TC",
-      "odds": 1.44,
-      "model_prob_pct": 66.4,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Raptors 905 vs Cleveland Charge",
-      "league": "NBA G-League",
-      "kickoff_utc": "2026-12-28T00:30:00Z",
-      "status": "prematch",
-      "home_team": "Raptors 905",
-      "away_team": "Cleveland Charge",
-      "market_odds": {
-        "home": 1.57,
-        "draw": null,
-        "away": 2.34,
-        "implied_prob_pct": {
-          "home": 59.8,
-          "draw": null,
-          "away": 40.2
-        }
-      },
-      "selection": "Cleveland Charge",
-      "odds": 2.34,
-      "model_prob_pct": 39.5,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Ciclista Olímpico vs Quimsa",
-      "league": "Argentinian LNB",
-      "kickoff_utc": "2026-12-28T01:05:00Z",
-      "status": "prematch",
-      "home_team": "Ciclista Olímpico",
-      "away_team": "Quimsa",
-      "market_odds": {
-        "home": 2.63,
-        "draw": null,
-        "away": 1.43,
-        "implied_prob_pct": {
-          "home": 35.2,
-          "draw": null,
-          "away": 64.8
-        }
-      },
-      "selection": "Quimsa",
-      "odds": 1.43,
-      "model_prob_pct": 64.5,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "basketball",
-      "event": "Santa Cruz Warriors vs Rio Grande Valley Vipers",
-      "league": "NBA G-League",
-      "kickoff_utc": "2026-12-28T02:00:00Z",
-      "status": "prematch",
-      "home_team": "Santa Cruz Warriors",
-      "away_team": "Rio Grande Valley Vipers",
-      "market_odds": {
-        "home": 2.01,
-        "draw": null,
-        "away": 1.74,
-        "implied_prob_pct": {
-          "home": 46.4,
-          "draw": null,
-          "away": 53.6
-        }
-      },
-      "selection": "Santa Cruz Warriors",
-      "odds": 2.01,
-      "model_prob_pct": 48.7,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Slovakia U20 vs Sweden U20",
-      "league": "IIHF World U20 Championship",
-      "kickoff_utc": "2026-12-27T20:30:00Z",
-      "status": "prematch",
-      "home_team": "Slovakia U20",
-      "away_team": "Sweden U20",
-      "market_odds": {
-        "home": 5.23,
-        "draw": 5.34,
-        "away": 1.43,
-        "implied_prob_pct": {
-          "home": 17.7,
-          "draw": 17.4,
-          "away": 64.9
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Switzerland U20 vs Norway U20",
-      "league": "IIHF World U20 Championship",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Switzerland U20",
-      "away_team": "Norway U20",
-      "market_odds": {
-        "home": 1.43,
-        "draw": 5.22,
-        "away": 5.34,
-        "implied_prob_pct": {
-          "home": 64.9,
-          "draw": 17.8,
-          "away": 17.4
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Germany U20 vs Finland U20",
-      "league": "IIHF World U20 Championship",
-      "kickoff_utc": "2026-12-28T01:30:00Z",
-      "status": "prematch",
-      "home_team": "Germany U20",
-      "away_team": "Finland U20",
-      "market_odds": {
-        "home": 13.28,
-        "draw": 8.99,
-        "away": 1.11,
-        "implied_prob_pct": {
-          "home": 6.9,
-          "draw": 10.2,
-          "away": 82.8
-        }
-      },
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Chicago Blackhawks vs Philadelphia Flyers",
-      "league": "NHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Chicago Blackhawks",
-      "away_team": "Philadelphia Flyers",
-      "market_odds": {
-        "home": 2.95,
-        "draw": 4.15,
-        "away": 2.09,
-        "implied_prob_pct": {
-          "home": 32,
-          "draw": 22.8,
-          "away": 45.2
-        }
-      },
-      "selection": "Philadelphia Flyers",
-      "odds": 2.09,
-      "model_prob_pct": 46.4,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "St. Louis Blues vs New York Rangers",
-      "league": "NHL",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "St. Louis Blues",
-      "away_team": "New York Rangers",
-      "market_odds": {
-        "home": 2.16,
-        "draw": 4.18,
-        "away": 2.8,
-        "implied_prob_pct": {
-          "home": 43.7,
-          "draw": 22.6,
-          "away": 33.7
-        }
-      },
-      "selection": "St. Louis Blues",
-      "odds": 2.16,
-      "model_prob_pct": 40.9,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Columbus Blue Jackets vs Edmonton Oilers",
-      "league": "NHL",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Columbus Blue Jackets",
-      "away_team": "Edmonton Oilers",
-      "market_odds": {
-        "home": 3.23,
-        "draw": 4.25,
-        "away": 1.95,
-        "implied_prob_pct": {
-          "home": 29.3,
-          "draw": 22.2,
-          "away": 48.5
-        }
-      },
-      "selection": "Edmonton Oilers",
-      "odds": 1.95,
-      "model_prob_pct": 45.5,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "New Jersey Devils vs Boston Bruins",
-      "league": "NHL",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "New Jersey Devils",
-      "away_team": "Boston Bruins",
-      "market_odds": {
-        "home": 1.84,
-        "draw": 4.48,
-        "away": 3.43,
-        "implied_prob_pct": {
-          "home": 51.4,
-          "draw": 21.1,
-          "away": 27.6
-        }
-      },
-      "selection": "New Jersey Devils",
-      "odds": 1.84,
-      "model_prob_pct": 53.1,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Montreal Canadiens vs Dallas Stars",
-      "league": "NHL",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Montreal Canadiens",
-      "away_team": "Dallas Stars",
-      "market_odds": {
-        "home": 2.62,
-        "draw": 3.99,
-        "away": 2.34,
-        "implied_prob_pct": {
-          "home": 36,
-          "draw": 23.7,
-          "away": 40.3
-        }
-      },
-      "selection": "Montreal Canadiens",
-      "odds": 2.62,
-      "model_prob_pct": 35.5,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "New York Islanders vs Ottawa Senators",
-      "league": "NHL",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "New York Islanders",
-      "away_team": "Ottawa Senators",
-      "market_odds": {
-        "home": 3.43,
-        "draw": 4.25,
-        "away": 1.88,
-        "implied_prob_pct": {
-          "home": 27.5,
-          "draw": 22.2,
-          "away": 50.2
-        }
-      },
-      "selection": "New York Islanders",
-      "odds": 3.43,
-      "model_prob_pct": 39.9,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Anaheim Ducks vs Colorado Avalanche",
-      "league": "NHL",
-      "kickoff_utc": "2026-12-28T01:00:00Z",
-      "status": "prematch",
-      "home_team": "Anaheim Ducks",
-      "away_team": "Colorado Avalanche",
-      "market_odds": {
-        "home": 3.25,
-        "draw": 4.45,
-        "away": 1.9,
-        "implied_prob_pct": {
-          "home": 29.1,
-          "draw": 21.2,
-          "away": 49.7
-        }
-      },
-      "selection": "Anaheim Ducks",
-      "odds": 3.25,
-      "model_prob_pct": 33.6,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Utica Comets vs Laval Rocket",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Utica Comets",
-      "away_team": "Laval Rocket",
-      "market_odds": {
-        "home": 2.31,
-        "draw": 4.12,
-        "away": 2.44,
-        "implied_prob_pct": {
-          "home": 39.9,
-          "draw": 22.4,
-          "away": 37.8
-        }
-      },
-      "selection": "Utica Comets",
-      "odds": 2.31,
-      "model_prob_pct": 44.4,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Wilkes-Barre Scranton Penguins vs Hershey Bears",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-27T20:05:00Z",
-      "status": "prematch",
-      "home_team": "Wilkes-Barre Scranton Penguins",
-      "away_team": "Hershey Bears",
-      "market_odds": {
-        "home": 2.54,
-        "draw": 4.14,
-        "away": 2.21,
-        "implied_prob_pct": {
-          "home": 36.2,
-          "draw": 22.2,
-          "away": 41.6
-        }
-      },
-      "selection": "Wilkes-Barre Scranton Penguins",
-      "odds": 2.54,
-      "model_prob_pct": 43.5,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Lehigh Valley Phantoms vs Hartford Wolf Pack",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-27T20:05:00Z",
-      "status": "prematch",
-      "home_team": "Lehigh Valley Phantoms",
-      "away_team": "Hartford Wolf Pack",
-      "market_odds": {
-        "home": 2.34,
-        "draw": 4.14,
-        "away": 2.4,
-        "implied_prob_pct": {
-          "home": 39.4,
-          "draw": 22.3,
-          "away": 38.4
-        }
-      },
-      "selection": "Lehigh Valley Phantoms",
-      "odds": 2.34,
-      "model_prob_pct": 35.9,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Springfield Thunderbirds vs Providence Bruins",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-27T20:05:00Z",
-      "status": "prematch",
-      "home_team": "Springfield Thunderbirds",
-      "away_team": "Providence Bruins",
-      "market_odds": {
-        "home": 2.74,
-        "draw": 4.11,
-        "away": 2.1,
-        "implied_prob_pct": {
-          "home": 33.7,
-          "draw": 22.4,
           "away": 43.9
         }
       },
-      "selection": "Springfield Thunderbirds",
-      "odds": 2.74,
-      "model_prob_pct": 35.6,
+      "selection": "Aaron Funk",
+      "odds": 1.65,
+      "model_prob_pct": 60.3,
       "model_pick": "home",
       "source": "Live2Sport"
     },
     {
-      "sport": "hockey",
-      "event": "Rochester Americans vs Syracuse Crunch",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-27T20:05:00Z",
+      "sport": "tennis",
+      "event": "Calvin Mueller vs Hao Sheng Koay",
+      "league": "ITF Tournaments",
+      "kickoff_utc": "2026-12-29T01:30:00Z",
       "status": "prematch",
-      "home_team": "Rochester Americans",
-      "away_team": "Syracuse Crunch",
+      "home_team": "Calvin Mueller",
+      "away_team": "Hao Sheng Koay",
       "market_odds": {
-        "home": 1.94,
-        "draw": 4.22,
-        "away": 3.03,
+        "home": 1.21,
+        "draw": null,
+        "away": 3.99,
         "implied_prob_pct": {
-          "home": 47.6,
-          "draw": 21.9,
-          "away": 30.5
+          "home": 76.7,
+          "draw": null,
+          "away": 23.3
         }
       },
-      "selection": "Rochester Americans",
-      "odds": 1.94,
-      "model_prob_pct": 51.5,
-      "model_pick": "home",
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
       "source": "Live2Sport"
     },
     {
-      "sport": "hockey",
-      "event": "Chicago Wolves vs Grand Rapids Griffins",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
+      "sport": "tennis",
+      "event": "Oleg Prihodko vs Pawit Sornlaksup",
+      "league": "ITF Tournaments",
+      "kickoff_utc": "2026-12-29T01:30:00Z",
       "status": "prematch",
-      "home_team": "Chicago Wolves",
-      "away_team": "Grand Rapids Griffins",
-      "market_odds": {
-        "home": 2.6,
-        "draw": 4.14,
-        "away": 2.18,
-        "implied_prob_pct": {
-          "home": 35.5,
-          "draw": 22.3,
-          "away": 42.3
-        }
-      },
-      "selection": "Grand Rapids Griffins",
-      "odds": 2.18,
-      "model_prob_pct": 44.0,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Rockford IceHogs vs Iowa Wild",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "Rockford IceHogs",
-      "away_team": "Iowa Wild",
-      "market_odds": {
-        "home": 2.23,
-        "draw": 4.14,
-        "away": 2.52,
-        "implied_prob_pct": {
-          "home": 41.3,
-          "draw": 22.2,
-          "away": 36.5
-        }
-      },
-      "selection": "Rockford IceHogs",
-      "odds": 2.23,
-      "model_prob_pct": 46.5,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Coachella Valley Firebirds vs Ontario Reign",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Coachella Valley Firebirds",
-      "away_team": "Ontario Reign",
-      "market_odds": {
-        "home": 2.29,
-        "draw": 4.15,
-        "away": 2.46,
-        "implied_prob_pct": {
-          "home": 40.3,
-          "draw": 22.2,
-          "away": 37.5
-        }
-      },
-      "selection": "Ontario Reign",
-      "odds": 2.46,
-      "model_prob_pct": 36.7,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "San Diego Gulls vs Tucson Roadrunners",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-28T01:00:00Z",
-      "status": "prematch",
-      "home_team": "San Diego Gulls",
-      "away_team": "Tucson Roadrunners",
-      "market_odds": {
-        "home": 2.68,
-        "draw": 4.13,
-        "away": 2.13,
-        "implied_prob_pct": {
-          "home": 34.4,
-          "draw": 22.3,
-          "away": 43.3
-        }
-      },
-      "selection": "Tucson Roadrunners",
-      "odds": 2.13,
-      "model_prob_pct": 41.8,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Bakersfield Condors vs San Jose Barracuda",
-      "league": "AHL",
-      "kickoff_utc": "2026-12-28T01:10:00Z",
-      "status": "prematch",
-      "home_team": "Bakersfield Condors",
-      "away_team": "San Jose Barracuda",
-      "market_odds": {
-        "home": 3.02,
-        "draw": 4.35,
-        "away": 1.91,
-        "implied_prob_pct": {
-          "home": 30.5,
-          "draw": 21.2,
-          "away": 48.3
-        }
-      },
-      "selection": "San Jose Barracuda",
-      "odds": 1.91,
-      "model_prob_pct": 48.7,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Calgary Hitmen vs Lethbridge Hurricanes",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Calgary Hitmen",
-      "away_team": "Lethbridge Hurricanes",
-      "market_odds": {
-        "home": 1.55,
-        "draw": 4.96,
-        "away": 4.36,
-        "implied_prob_pct": {
-          "home": 60,
-          "draw": 18.7,
-          "away": 21.3
-        }
-      },
-      "selection": "Calgary Hitmen",
-      "odds": 1.55,
-      "model_prob_pct": 60.1,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Brandon Wheat Kings vs Regina Pats",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
-      "status": "prematch",
-      "home_team": "Brandon Wheat Kings",
-      "away_team": "Regina Pats",
-      "market_odds": {
-        "home": 1.89,
-        "draw": 4.47,
-        "away": 3.05,
-        "implied_prob_pct": {
-          "home": 49,
-          "draw": 20.7,
-          "away": 30.3
-        }
-      },
-      "selection": "Brandon Wheat Kings",
-      "odds": 1.89,
-      "model_prob_pct": 53.5,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Medicine Hat Tigers vs Red Deer Rebels",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "Medicine Hat Tigers",
-      "away_team": "Red Deer Rebels",
-      "market_odds": {
-        "home": 1.54,
-        "draw": 4.97,
-        "away": 4.35,
-        "implied_prob_pct": {
-          "home": 60.1,
-          "draw": 18.6,
-          "away": 21.3
-        }
-      },
-      "selection": "Medicine Hat Tigers",
-      "odds": 1.54,
-      "model_prob_pct": 64.7,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Saskatoon Blades vs Prince Albert Raiders",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "Saskatoon Blades",
-      "away_team": "Prince Albert Raiders",
-      "market_odds": {
-        "home": 2.19,
-        "draw": 4.3,
-        "away": 2.55,
-        "implied_prob_pct": {
-          "home": 42.2,
-          "draw": 21.5,
-          "away": 36.3
-        }
-      },
-      "selection": "Prince Albert Raiders",
-      "odds": 2.55,
-      "model_prob_pct": 37.1,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Swift Current Broncos vs Moose Jaw Warriors",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "Swift Current Broncos",
-      "away_team": "Moose Jaw Warriors",
-      "market_odds": {
-        "home": 2.28,
-        "draw": 4.4,
-        "away": 2.41,
-        "implied_prob_pct": {
-          "home": 40.6,
-          "draw": 21,
-          "away": 38.4
-        }
-      },
-      "selection": "Moose Jaw Warriors",
-      "odds": 2.41,
-      "model_prob_pct": 40.9,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Vancouver Giants vs Kamloops Blazers",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Vancouver Giants",
-      "away_team": "Kamloops Blazers",
-      "market_odds": {
-        "home": 1.92,
-        "draw": 4.49,
-        "away": 2.96,
-        "implied_prob_pct": {
-          "home": 48.2,
-          "draw": 20.6,
-          "away": 31.2
-        }
-      },
-      "selection": "Vancouver Giants",
-      "odds": 1.92,
-      "model_prob_pct": 48.8,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Kelowna Rockets vs Penticton Vees",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-27T23:05:00Z",
-      "status": "prematch",
-      "home_team": "Kelowna Rockets",
-      "away_team": "Penticton Vees",
-      "market_odds": {
-        "home": 2.73,
-        "draw": 4.23,
-        "away": 2.09,
-        "implied_prob_pct": {
-          "home": 33.9,
-          "draw": 21.9,
-          "away": 44.3
-        }
-      },
-      "selection": "Penticton Vees",
-      "odds": 2.09,
-      "model_prob_pct": 43.3,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Victoria Royals vs Prince George Cougars",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-27T23:05:00Z",
-      "status": "prematch",
-      "home_team": "Victoria Royals",
-      "away_team": "Prince George Cougars",
-      "market_odds": {
-        "home": 1.45,
-        "draw": 5.44,
-        "away": 4.86,
-        "implied_prob_pct": {
-          "home": 63.9,
-          "draw": 17,
-          "away": 19.1
-        }
-      },
-      "selection": "Victoria Royals",
-      "odds": 1.45,
-      "model_prob_pct": 60.7,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Portland Winterhawks vs Tri-City Americans",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Portland Winterhawks",
-      "away_team": "Tri-City Americans",
-      "market_odds": {
-        "home": 1.92,
-        "draw": 4.35,
-        "away": 3.04,
-        "implied_prob_pct": {
-          "home": 48.2,
-          "draw": 21.3,
-          "away": 30.5
-        }
-      },
-      "selection": "Portland Winterhawks",
-      "odds": 1.92,
-      "model_prob_pct": 49.3,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Everett Silvertips vs Edmonton Oil Kings",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-28T00:05:00Z",
-      "status": "prematch",
-      "home_team": "Everett Silvertips",
-      "away_team": "Edmonton Oil Kings",
-      "market_odds": {
-        "home": 2.07,
-        "draw": 4.28,
-        "away": 2.73,
-        "implied_prob_pct": {
-          "home": 44.6,
-          "draw": 21.6,
-          "away": 33.8
-        }
-      },
-      "selection": "Edmonton Oil Kings",
-      "odds": 2.73,
-      "model_prob_pct": 31.0,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Seattle Thunderbirds vs Spokane Chiefs",
-      "league": "WHL",
-      "kickoff_utc": "2026-12-28T00:05:00Z",
-      "status": "prematch",
-      "home_team": "Seattle Thunderbirds",
-      "away_team": "Spokane Chiefs",
-      "market_odds": {
-        "home": 2.79,
-        "draw": 4.3,
-        "away": 2.04,
-        "implied_prob_pct": {
-          "home": 33.2,
-          "draw": 21.5,
-          "away": 45.3
-        }
-      },
-      "selection": "Spokane Chiefs",
-      "odds": 2.04,
-      "model_prob_pct": 46.8,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Greensboro Gargoyles vs Norfolk Admirals",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Greensboro Gargoyles",
-      "away_team": "Norfolk Admirals",
-      "market_odds": {
-        "home": 1.77,
-        "draw": 5.72,
-        "away": 2.69,
-        "implied_prob_pct": {
-          "home": 50.8,
-          "draw": 15.7,
-          "away": 33.4
-        }
-      },
-      "selection": "Greensboro Gargoyles",
-      "odds": 1.77,
-      "model_prob_pct": 52.6,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Maine Mariners vs Adirondack Thunder",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Maine Mariners",
-      "away_team": "Adirondack Thunder",
-      "market_odds": {
-        "home": 2.12,
-        "draw": 4.35,
-        "away": 2.52,
-        "implied_prob_pct": {
-          "home": 42.9,
-          "draw": 20.9,
-          "away": 36.1
-        }
-      },
-      "selection": "Adirondack Thunder",
-      "odds": 2.52,
-      "model_prob_pct": 35.9,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Trois-Rivières Lions vs Reading Royals",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Trois-Rivières Lions",
-      "away_team": "Reading Royals",
-      "market_odds": {
-        "home": 2,
-        "draw": 5.56,
-        "away": 2.32,
-        "implied_prob_pct": {
-          "home": 45,
-          "draw": 16.2,
-          "away": 38.8
-        }
-      },
-      "selection": "Reading Royals",
-      "odds": 2.32,
-      "model_prob_pct": 43.4,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Savannah Ghost Pirates vs Jacksonville IceMen",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Savannah Ghost Pirates",
-      "away_team": "Jacksonville IceMen",
+      "home_team": "Oleg Prihodko",
+      "away_team": "Pawit Sornlaksup",
       "market_odds": {
         "home": 1.58,
-        "draw": 5.83,
-        "away": 3.33,
+        "draw": null,
+        "away": 2.23,
         "implied_prob_pct": {
-          "home": 57.3,
-          "draw": 15.5,
-          "away": 27.2
+          "home": 58.5,
+          "draw": null,
+          "away": 41.5
         }
       },
-      "selection": "Savannah Ghost Pirates",
+      "selection": "Oleg Prihodko",
       "odds": 1.58,
-      "model_prob_pct": 61.8,
+      "model_prob_pct": 67.1,
       "model_pick": "home",
       "source": "Live2Sport"
     },
     {
-      "sport": "hockey",
-      "event": "Sorel-Tracy Hawks vs Saint-Hyacinthe Bataillon",
-      "league": "LNAH",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
+      "sport": "cricket",
+      "event": "Tripura vs Uttar Pradesh",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:15:00Z",
       "status": "prematch",
-      "home_team": "Sorel-Tracy Hawks",
-      "away_team": "Saint-Hyacinthe Bataillon",
+      "home_team": "Tripura",
+      "away_team": "Uttar Pradesh",
       "market_odds": {
-        "home": 3.14,
-        "draw": 5.92,
-        "away": 1.61,
+        "home": 7.55,
+        "draw": null,
+        "away": 1.07,
         "implied_prob_pct": {
-          "home": 28.7,
-          "draw": 15.2,
-          "away": 56
+          "home": 12.4,
+          "draw": null,
+          "away": 87.6
         }
       },
-      "selection": "Sorel-Tracy Hawks",
-      "odds": 3.14,
-      "model_prob_pct": 28.5,
-      "model_pick": "home",
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
       "source": "Live2Sport"
     },
     {
-      "sport": "hockey",
-      "event": "Greenville Swamp Rabbits vs South Carolina Stingrays",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T20:05:00Z",
+      "sport": "cricket",
+      "event": "Karnataka vs Odisha",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:15:00Z",
       "status": "prematch",
-      "home_team": "Greenville Swamp Rabbits",
-      "away_team": "South Carolina Stingrays",
+      "home_team": "Karnataka",
+      "away_team": "Odisha",
       "market_odds": {
-        "home": 2.76,
-        "draw": 5.13,
-        "away": 1.83,
+        "home": 1.11,
+        "draw": null,
+        "away": 5.04,
         "implied_prob_pct": {
-          "home": 32.8,
-          "draw": 17.7,
-          "away": 49.5
+          "home": 82,
+          "draw": null,
+          "away": 18
         }
       },
-      "selection": "South Carolina Stingrays",
-      "odds": 1.83,
-      "model_prob_pct": 54.1,
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Assam vs Bengal",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:15:00Z",
+      "status": "prematch",
+      "home_team": "Assam",
+      "away_team": "Bengal",
+      "market_odds": {
+        "home": 2.27,
+        "draw": null,
+        "away": 1.56,
+        "implied_prob_pct": {
+          "home": 40.7,
+          "draw": null,
+          "away": 59.3
+        }
+      },
+      "selection": "Bengal",
+      "odds": 1.56,
+      "model_prob_pct": 54.8,
       "model_pick": "away",
       "source": "Live2Sport"
     },
     {
-      "sport": "hockey",
-      "event": "Jonquière Marquis vs Manotick Mariners",
-      "league": "LNAH",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
+      "sport": "cricket",
+      "event": "Puducherry vs Kerala",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:15:00Z",
       "status": "prematch",
-      "home_team": "Jonquière Marquis",
-      "away_team": "Manotick Mariners",
+      "home_team": "Puducherry",
+      "away_team": "Kerala",
       "market_odds": {
-        "home": 2.26,
-        "draw": 5.8,
-        "away": 1.97,
+        "home": 1.71,
+        "draw": null,
+        "away": 2.07,
         "implied_prob_pct": {
-          "home": 39.4,
-          "draw": 15.4,
+          "home": 54.8,
+          "draw": null,
           "away": 45.2
         }
       },
-      "selection": "Manotick Mariners",
-      "odds": 1.97,
-      "model_prob_pct": 50.4,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Thetford Assurancia vs Saint-Georges Cool FM 103.5",
-      "league": "LNAH",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
-      "status": "prematch",
-      "home_team": "Thetford Assurancia",
-      "away_team": "Saint-Georges Cool FM 103.5",
-      "market_odds": {
-        "home": 1.34,
-        "draw": 7.07,
-        "away": 4.5,
-        "implied_prob_pct": {
-          "home": 67.2,
-          "draw": 12.7,
-          "away": 20
-        }
-      },
-      "selection": "Thetford Assurancia",
-      "odds": 1.34,
-      "model_prob_pct": 67.3,
+      "selection": "Puducherry",
+      "odds": 1.71,
+      "model_prob_pct": 61.4,
       "model_pick": "home",
       "source": "Live2Sport"
     },
     {
-      "sport": "hockey",
-      "event": "Bloomington Bison vs Cincinnati Cyclones",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
+      "sport": "cricket",
+      "event": "Gujarat vs Services",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
       "status": "prematch",
-      "home_team": "Bloomington Bison",
-      "away_team": "Cincinnati Cyclones",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "New Mexico Goatheads vs Tahoe Knight Monsters",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T22:00:00Z",
-      "status": "prematch",
-      "home_team": "New Mexico Goatheads",
-      "away_team": "Tahoe Knight Monsters",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Fort Wayne Komets vs Kalamazoo Wings",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T22:05:00Z",
-      "status": "prematch",
-      "home_team": "Fort Wayne Komets",
-      "away_team": "Kalamazoo Wings",
+      "home_team": "Gujarat",
+      "away_team": "Services",
       "market_odds": {
-        "home": 2.43,
-        "draw": 4.26,
-        "away": 2.14,
-        "implied_prob_pct": {
-          "home": 37,
-          "draw": 21.1,
-          "away": 42
-        }
-      },
-      "selection": "Kalamazoo Wings",
-      "odds": 2.14,
-      "model_prob_pct": 45.9,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Kansas City Mavericks vs Wichita Thunder",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T22:05:00Z",
-      "status": "prematch",
-      "home_team": "Kansas City Mavericks",
-      "away_team": "Wichita Thunder",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Worcester Railers vs Trenton Ironhawks",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T22:05:00Z",
-      "status": "prematch",
-      "home_team": "Worcester Railers",
-      "away_team": "Trenton Ironhawks",
-      "market_odds": {
-        "home": 2.02,
-        "draw": 4.05,
-        "away": 2.73,
-        "implied_prob_pct": {
-          "home": 44.7,
-          "draw": 22.3,
-          "away": 33.1
-        }
-      },
-      "selection": "Worcester Railers",
-      "odds": 2.02,
-      "model_prob_pct": 48.1,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Toledo Walleye vs Indy Fuel",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T22:15:00Z",
-      "status": "prematch",
-      "home_team": "Toledo Walleye",
-      "away_team": "Indy Fuel",
-      "market_odds": {
-        "home": 1.43,
-        "draw": 5.17,
-        "away": 4.59,
-        "implied_prob_pct": {
-          "home": 63,
-          "draw": 17.4,
-          "away": 19.6
-        }
-      },
-      "selection": "Toledo Walleye",
-      "odds": 1.43,
-      "model_prob_pct": 66.5,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Florida Everblades vs Orlando Solar Bears",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Florida Everblades",
-      "away_team": "Orlando Solar Bears",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Rapid City Rush vs Idaho Steelheads",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T23:05:00Z",
-      "status": "prematch",
-      "home_team": "Rapid City Rush",
-      "away_team": "Idaho Steelheads",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Allen Americans vs Tulsa Oilers",
-      "league": "ECHL",
-      "kickoff_utc": "2026-12-27T23:10:00Z",
-      "status": "prematch",
-      "home_team": "Allen Americans",
-      "away_team": "Tulsa Oilers",
-      "market_odds": {
-        "home": 1.87,
-        "draw": 4.61,
-        "away": 2.87,
-        "implied_prob_pct": {
-          "home": 48.6,
-          "draw": 19.7,
-          "away": 31.7
-        }
-      },
-      "selection": "Tulsa Oilers",
-      "odds": 2.87,
-      "model_prob_pct": 30.6,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Fassa vs Alleghe",
-      "league": "Italian IHL",
-      "kickoff_utc": "2026-12-27T19:45:00Z",
-      "status": "prematch",
-      "home_team": "Fassa",
-      "away_team": "Alleghe",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Birmingham Bulls vs Huntsville Havoc",
-      "league": "SPHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Birmingham Bulls",
-      "away_team": "Huntsville Havoc",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Fayetteville Marksmen vs Pee Dee IceCats",
-      "league": "SPHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Fayetteville Marksmen",
-      "away_team": "Pee Dee IceCats",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Knoxville Ice Bears vs Evansville Thunderbolts",
-      "league": "SPHL",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Knoxville Ice Bears",
-      "away_team": "Evansville Thunderbolts",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Port Huron Prowlers vs Blue Ridge Bobcats",
-      "league": "FPHL",
-      "kickoff_utc": "2026-12-27T20:05:00Z",
-      "status": "prematch",
-      "home_team": "Port Huron Prowlers",
-      "away_team": "Blue Ridge Bobcats",
-      "market_odds": {
-        "home": 1.72,
-        "draw": 5.92,
-        "away": 2.78,
-        "implied_prob_pct": {
-          "home": 52.4,
-          "draw": 15.2,
-          "away": 32.4
-        }
-      },
-      "selection": "Port Huron Prowlers",
-      "odds": 1.72,
-      "model_prob_pct": 55.6,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Quad City Storm vs Peoria Rivermen",
-      "league": "SPHL",
-      "kickoff_utc": "2026-12-27T20:10:00Z",
-      "status": "prematch",
-      "home_team": "Quad City Storm",
-      "away_team": "Peoria Rivermen",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "San Jose Sea Lions vs New York Sirens",
-      "league": "PWHL Women",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
-      "status": "prematch",
-      "home_team": "San Jose Sea Lions",
-      "away_team": "New York Sirens",
-      "market_odds": {
-        "home": 2.55,
-        "draw": 3.79,
-        "away": 2.29,
-        "implied_prob_pct": {
-          "home": 35.9,
-          "draw": 24.1,
-          "away": 40
-        }
-      },
-      "selection": "New York Sirens",
-      "odds": 2.29,
-      "model_prob_pct": 41.0,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Topeka Scarecrows vs Mid-South Monarchs",
-      "league": "FPHL",
-      "kickoff_utc": "2026-12-27T22:05:00Z",
-      "status": "prematch",
-      "home_team": "Topeka Scarecrows",
-      "away_team": "Mid-South Monarchs",
-      "market_odds": {
-        "home": 1.91,
-        "draw": 5.66,
-        "away": 2.44,
-        "implied_prob_pct": {
-          "home": 47.2,
-          "draw": 15.9,
-          "away": 36.9
-        }
-      },
-      "selection": "Mid-South Monarchs",
-      "odds": 2.44,
-      "model_prob_pct": 37.9,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Pensacola Ice Flyers vs Athens Rock Lobsters",
-      "league": "SPHL",
-      "kickoff_utc": "2026-12-27T22:05:00Z",
-      "status": "prematch",
-      "home_team": "Pensacola Ice Flyers",
-      "away_team": "Athens Rock Lobsters",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "hockey",
-      "event": "Seattle Torrent vs Minnesota Frost",
-      "league": "PWHL Women",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Seattle Torrent",
-      "away_team": "Minnesota Frost",
-      "market_odds": {
-        "home": 2.25,
-        "draw": 3.84,
-        "away": 2.61,
-        "implied_prob_pct": {
-          "home": 40.8,
-          "draw": 23.9,
-          "away": 35.2
-        }
-      },
-      "selection": "Seattle Torrent",
-      "odds": 2.25,
-      "model_prob_pct": 45.4,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Águilas de Mexicali vs Yaquis de Obregón",
-      "league": "LMP",
-      "kickoff_utc": "2026-12-27T23:00:00Z",
-      "status": "prematch",
-      "home_team": "Águilas de Mexicali",
-      "away_team": "Yaquis de Obregón",
-      "market_odds": {
-        "home": 1.74,
+        "home": 1.5,
         "draw": null,
-        "away": 1.95,
+        "away": 2.46,
         "implied_prob_pct": {
-          "home": 52.8,
+          "home": 62.1,
           "draw": null,
-          "away": 47.2
+          "away": 37.9
         }
       },
-      "selection": "Yaquis de Obregón",
-      "odds": 1.95,
-      "model_prob_pct": 45.8,
-      "model_pick": "away",
+      "selection": "Gujarat",
+      "odds": 1.5,
+      "model_prob_pct": 64.0,
+      "model_pick": "home",
       "source": "Live2Sport"
     },
     {
-      "sport": "baseball",
-      "event": "Cañeros de Los Mochis vs Tomateros de Culiacán",
-      "league": "LMP",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
+      "sport": "cricket",
+      "event": "Maharashtra vs Delhi",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
       "status": "prematch",
-      "home_team": "Cañeros de Los Mochis",
-      "away_team": "Tomateros de Culiacán",
-      "market_odds": {
-        "home": 1.88,
-        "draw": null,
-        "away": 1.82,
-        "implied_prob_pct": {
-          "home": 49.2,
-          "draw": null,
-          "away": 50.8
-        }
-      },
-      "selection": "Tomateros de Culiacán",
-      "odds": 1.82,
-      "model_prob_pct": 49.7,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Jaguares de Nayarit vs Charros de Jalisco",
-      "league": "LMP",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Jaguares de Nayarit",
-      "away_team": "Charros de Jalisco",
+      "home_team": "Maharashtra",
+      "away_team": "Delhi",
       "market_odds": {
         "home": 1.94,
         "draw": null,
@@ -2384,149 +1547,1073 @@
           "away": 52.3
         }
       },
-      "selection": "Charros de Jalisco",
+      "selection": "Delhi",
       "odds": 1.77,
-      "model_prob_pct": 51.7,
+      "model_prob_pct": 52.7,
       "model_pick": "away",
       "source": "Live2Sport"
     },
     {
-      "sport": "baseball",
-      "event": "Mayos de Navojoa vs Naranjeros de Hermosillo",
-      "league": "LMP",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
+      "sport": "cricket",
+      "event": "Tamil Nadu vs Vidarbha",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
       "status": "prematch",
-      "home_team": "Mayos de Navojoa",
-      "away_team": "Naranjeros de Hermosillo",
+      "home_team": "Tamil Nadu",
+      "away_team": "Vidarbha",
       "market_odds": {
-        "home": 2.05,
+        "home": 1.89,
         "draw": null,
+        "away": 1.86,
+        "implied_prob_pct": {
+          "home": 49.6,
+          "draw": null,
+          "away": 50.4
+        }
+      },
+      "selection": "Vidarbha",
+      "odds": 1.86,
+      "model_prob_pct": 51.1,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Haryana vs Mumbai",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Haryana",
+      "away_team": "Mumbai",
+      "market_odds": {
+        "home": 3.28,
+        "draw": null,
+        "away": 1.31,
+        "implied_prob_pct": {
+          "home": 28.5,
+          "draw": null,
+          "away": 71.5
+        }
+      },
+      "selection": "Mumbai",
+      "odds": 1.31,
+      "model_prob_pct": 67.5,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Himachal Pradesh vs Goa",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Himachal Pradesh",
+      "away_team": "Goa",
+      "market_odds": {
+        "home": 1.99,
+        "draw": null,
+        "away": 1.73,
+        "implied_prob_pct": {
+          "home": 46.5,
+          "draw": null,
+          "away": 53.5
+        }
+      },
+      "selection": "Goa",
+      "odds": 1.73,
+      "model_prob_pct": 56.8,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Uttarakhand vs Madhya Pradesh",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Uttarakhand",
+      "away_team": "Madhya Pradesh",
+      "market_odds": {
+        "home": 2.16,
+        "draw": null,
+        "away": 1.65,
+        "implied_prob_pct": {
+          "home": 43.3,
+          "draw": null,
+          "away": 56.7
+        }
+      },
+      "selection": "Madhya Pradesh",
+      "odds": 1.65,
+      "model_prob_pct": 59.7,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Baroda vs Andhra Pradesh",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Baroda",
+      "away_team": "Andhra Pradesh",
+      "market_odds": {
+        "home": 1.76,
+        "draw": null,
+        "away": 2,
+        "implied_prob_pct": {
+          "home": 53.2,
+          "draw": null,
+          "away": 46.8
+        }
+      },
+      "selection": "Baroda",
+      "odds": 1.76,
+      "model_prob_pct": 56.2,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Railways vs Bihar",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Railways",
+      "away_team": "Bihar",
+      "market_odds": {
+        "home": 1.59,
+        "draw": null,
+        "away": 2.27,
+        "implied_prob_pct": {
+          "home": 58.8,
+          "draw": null,
+          "away": 41.2
+        }
+      },
+      "selection": "Railways",
+      "odds": 1.59,
+      "model_prob_pct": 58.4,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Jammu and Kashmir vs Jharkhand",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Jammu and Kashmir",
+      "away_team": "Jharkhand",
+      "market_odds": {
+        "home": 2.51,
+        "draw": null,
+        "away": 1.49,
+        "implied_prob_pct": {
+          "home": 37.3,
+          "draw": null,
+          "away": 62.8
+        }
+      },
+      "selection": "Jharkhand",
+      "odds": 1.49,
+      "model_prob_pct": 66.8,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Saurashtra vs Hyderabad",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Saurashtra",
+      "away_team": "Hyderabad",
+      "market_odds": {
+        "home": 1.59,
+        "draw": null,
+        "away": 2.27,
+        "implied_prob_pct": {
+          "home": 58.8,
+          "draw": null,
+          "away": 41.2
+        }
+      },
+      "selection": "Saurashtra",
+      "odds": 1.59,
+      "model_prob_pct": 60.6,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Chandigarh vs Chhattisgarh",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Chandigarh",
+      "away_team": "Chhattisgarh",
+      "market_odds": {
+        "home": 1.29,
+        "draw": null,
+        "away": 3.47,
+        "implied_prob_pct": {
+          "home": 72.9,
+          "draw": null,
+          "away": 27.1
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "cricket",
+      "event": "Punjab vs Rajasthan",
+      "league": "Vijay Hazare Trophy",
+      "kickoff_utc": "2026-12-29T03:30:00Z",
+      "status": "prematch",
+      "home_team": "Punjab",
+      "away_team": "Rajasthan",
+      "market_odds": {
+        "home": 1.36,
+        "draw": null,
+        "away": 3.02,
+        "implied_prob_pct": {
+          "home": 68.9,
+          "draw": null,
+          "away": 31.1
+        }
+      },
+      "selection": "Punjab",
+      "odds": 1.36,
+      "model_prob_pct": 69.7,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Slovakia U20 vs USA U20",
+      "league": "IIHF World U20 Championship",
+      "kickoff_utc": "2026-12-28T20:30:00Z",
+      "status": "prematch",
+      "home_team": "Slovakia U20",
+      "away_team": "USA U20",
+      "market_odds": {
+        "home": 10.81,
+        "draw": 8.61,
+        "away": 1.15,
+        "implied_prob_pct": {
+          "home": 8.6,
+          "draw": 10.8,
+          "away": 80.6
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Canada U20 vs Latvia U20",
+      "league": "IIHF World U20 Championship",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "Canada U20",
+      "away_team": "Latvia U20",
+      "market_odds": {
+        "home": 1.01,
+        "draw": 20.25,
+        "away": 34.67,
+        "implied_prob_pct": {
+          "home": 92.7,
+          "draw": 4.6,
+          "away": 2.7
+        }
+      },
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Buffalo Sabres vs Detroit Red Wings",
+      "league": "NHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Buffalo Sabres",
+      "away_team": "Detroit Red Wings",
+      "market_odds": {
+        "home": 2.18,
+        "draw": 4.17,
+        "away": 2.77,
+        "implied_prob_pct": {
+          "home": 43.3,
+          "draw": 22.6,
+          "away": 34.1
+        }
+      },
+      "selection": "Buffalo Sabres",
+      "odds": 2.18,
+      "model_prob_pct": 45.7,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Carolina Hurricanes vs Tampa Bay Lightning",
+      "league": "NHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Carolina Hurricanes",
+      "away_team": "Tampa Bay Lightning",
+      "market_odds": {
+        "home": 1.72,
+        "draw": 4.5,
+        "away": 3.9,
+        "implied_prob_pct": {
+          "home": 54.8,
+          "draw": 21,
+          "away": 24.2
+        }
+      },
+      "selection": "Carolina Hurricanes",
+      "odds": 1.72,
+      "model_prob_pct": 56.2,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Florida Panthers vs Nashville Predators",
+      "league": "NHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Florida Panthers",
+      "away_team": "Nashville Predators",
+      "market_odds": {
+        "home": 1.94,
+        "draw": 4.29,
+        "away": 3.21,
+        "implied_prob_pct": {
+          "home": 48.6,
+          "draw": 22,
+          "away": 29.4
+        }
+      },
+      "selection": "Nashville Predators",
+      "odds": 3.21,
+      "model_prob_pct": 30.1,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Washington Capitals vs Edmonton Oilers",
+      "league": "NHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Washington Capitals",
+      "away_team": "Edmonton Oilers",
+      "market_odds": {
+        "home": 2.03,
+        "draw": 4.16,
+        "away": 3.05,
+        "implied_prob_pct": {
+          "home": 46.4,
+          "draw": 22.7,
+          "away": 30.9
+        }
+      },
+      "selection": "Edmonton Oilers",
+      "odds": 3.05,
+      "model_prob_pct": 27.6,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Winnipeg Jets vs San Jose Sharks",
+      "league": "NHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Winnipeg Jets",
+      "away_team": "San Jose Sharks",
+      "market_odds": {
+        "home": 2.12,
+        "draw": 4.23,
+        "away": 2.87,
+        "implied_prob_pct": {
+          "home": 44.6,
+          "draw": 22.4,
+          "away": 33
+        }
+      },
+      "selection": "San Jose Sharks",
+      "odds": 2.87,
+      "model_prob_pct": 33.4,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Vancouver Canucks vs Los Angeles Kings",
+      "league": "NHL",
+      "kickoff_utc": "2026-12-29T02:30:00Z",
+      "status": "prematch",
+      "home_team": "Vancouver Canucks",
+      "away_team": "Los Angeles Kings",
+      "market_odds": {
+        "home": 4.05,
+        "draw": 4.59,
         "away": 1.68,
         "implied_prob_pct": {
-          "home": 45,
+          "home": 23.3,
+          "draw": 20.6,
+          "away": 56.2
+        }
+      },
+      "selection": "Los Angeles Kings",
+      "odds": 1.68,
+      "model_prob_pct": 52.9,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Brampton Steelheads vs Brantford Bulldogs",
+      "league": "OHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Brampton Steelheads",
+      "away_team": "Brantford Bulldogs",
+      "market_odds": {
+        "home": 3.26,
+        "draw": 4.46,
+        "away": 1.78,
+        "implied_prob_pct": {
+          "home": 28.1,
+          "draw": 20.5,
+          "away": 51.4
+        }
+      },
+      "selection": "Brampton Steelheads",
+      "odds": 3.26,
+      "model_prob_pct": 25.8,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Flint Firebirds vs Saginaw Spirit",
+      "league": "OHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Flint Firebirds",
+      "away_team": "Saginaw Spirit",
+      "market_odds": {
+        "home": 1.83,
+        "draw": 4.49,
+        "away": 3.1,
+        "implied_prob_pct": {
+          "home": 50.1,
+          "draw": 20.4,
+          "away": 29.5
+        }
+      },
+      "selection": "Flint Firebirds",
+      "odds": 1.83,
+      "model_prob_pct": 52.3,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Owen Sound Attack vs Barrie Colts",
+      "league": "OHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Owen Sound Attack",
+      "away_team": "Barrie Colts",
+      "market_odds": {
+        "home": 1.56,
+        "draw": 4.63,
+        "away": 4.23,
+        "implied_prob_pct": {
+          "home": 58.6,
+          "draw": 19.8,
+          "away": 21.6
+        }
+      },
+      "selection": "Owen Sound Attack",
+      "odds": 1.56,
+      "model_prob_pct": 56.3,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "St. Lawrence Saints vs Ferris State Bulldogs",
+      "league": "NCAA Hockey",
+      "kickoff_utc": "2026-12-28T20:00:00Z",
+      "status": "prematch",
+      "home_team": "St. Lawrence Saints",
+      "away_team": "Ferris State Bulldogs",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Cleveland Monsters vs Charlotte Checkers",
+      "league": "AHL",
+      "kickoff_utc": "2026-12-28T23:30:00Z",
+      "status": "prematch",
+      "home_team": "Cleveland Monsters",
+      "away_team": "Charlotte Checkers",
+      "market_odds": {
+        "home": 2.86,
+        "draw": 4.2,
+        "away": 2.02,
+        "implied_prob_pct": {
+          "home": 32.3,
+          "draw": 22,
+          "away": 45.7
+        }
+      },
+      "selection": "Cleveland Monsters",
+      "odds": 2.86,
+      "model_prob_pct": 36.2,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Calgary Wranglers vs Henderson Silver Knights",
+      "league": "AHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Calgary Wranglers",
+      "away_team": "Henderson Silver Knights",
+      "market_odds": {
+        "home": 2.31,
+        "draw": 4.15,
+        "away": 2.43,
+        "implied_prob_pct": {
+          "home": 39.9,
+          "draw": 22.2,
+          "away": 37.9
+        }
+      },
+      "selection": "Calgary Wranglers",
+      "odds": 2.31,
+      "model_prob_pct": 43.5,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Long Island Sharks vs Army Black Knights",
+      "league": "NCAA Hockey",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Long Island Sharks",
+      "away_team": "Army Black Knights",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Milwaukee Admirals vs Rockford IceHogs",
+      "league": "AHL",
+      "kickoff_utc": "2026-12-29T00:30:00Z",
+      "status": "prematch",
+      "home_team": "Milwaukee Admirals",
+      "away_team": "Rockford IceHogs",
+      "market_odds": {
+        "home": 1.87,
+        "draw": 4.19,
+        "away": 3.24,
+        "implied_prob_pct": {
+          "home": 49.4,
+          "draw": 22.1,
+          "away": 28.5
+        }
+      },
+      "selection": "Rockford IceHogs",
+      "odds": 3.24,
+      "model_prob_pct": 25.2,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Victoria Royals vs Prince George Cougars",
+      "league": "WHL",
+      "kickoff_utc": "2026-12-29T02:05:00Z",
+      "status": "prematch",
+      "home_team": "Victoria Royals",
+      "away_team": "Prince George Cougars",
+      "market_odds": {
+        "home": 1.44,
+        "draw": 5.24,
+        "away": 5.08,
+        "implied_prob_pct": {
+          "home": 64.2,
+          "draw": 17.6,
+          "away": 18.2
+        }
+      },
+      "selection": "Victoria Royals",
+      "odds": 1.44,
+      "model_prob_pct": 66.3,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Cape Breton Screaming Eagles vs Saint John Sea Dogs",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "Cape Breton Screaming Eagles",
+      "away_team": "Saint John Sea Dogs",
+      "market_odds": {
+        "home": 2.88,
+        "draw": 4.43,
+        "away": 1.97,
+        "implied_prob_pct": {
+          "home": 32.1,
+          "draw": 20.9,
+          "away": 47
+        }
+      },
+      "selection": "Saint John Sea Dogs",
+      "odds": 1.97,
+      "model_prob_pct": 40.3,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Charlottetown Islanders vs Halifax Mooseheads",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "Charlottetown Islanders",
+      "away_team": "Halifax Mooseheads",
+      "market_odds": {
+        "home": 3.62,
+        "draw": 4.73,
+        "away": 1.69,
+        "implied_prob_pct": {
+          "home": 25.6,
+          "draw": 19.6,
+          "away": 54.8
+        }
+      },
+      "selection": "Halifax Mooseheads",
+      "odds": 1.69,
+      "model_prob_pct": 51.2,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Moncton Wildcats vs Newfoundland Regiment",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-28T23:00:00Z",
+      "status": "prematch",
+      "home_team": "Moncton Wildcats",
+      "away_team": "Newfoundland Regiment",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Blainville-Boisbriand Armada vs Val-dOr Foreurs",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Blainville-Boisbriand Armada",
+      "away_team": "Val-dOr Foreurs",
+      "market_odds": {
+        "home": 3.42,
+        "draw": 4.11,
+        "away": 1.83,
+        "implied_prob_pct": {
+          "home": 27,
+          "draw": 22.5,
+          "away": 50.5
+        }
+      },
+      "selection": "Blainville-Boisbriand Armada",
+      "odds": 3.42,
+      "model_prob_pct": 19.3,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Drummondville Voltigeurs vs Baie-Comeau Drakkar",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Drummondville Voltigeurs",
+      "away_team": "Baie-Comeau Drakkar",
+      "market_odds": {
+        "home": 1.39,
+        "draw": 5.41,
+        "away": 5.54,
+        "implied_prob_pct": {
+          "home": 66.3,
+          "draw": 17,
+          "away": 16.6
+        }
+      },
+      "selection": "Drummondville Voltigeurs",
+      "odds": 1.39,
+      "model_prob_pct": 66.1,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Gatineau Olympiques vs Rouyn-Noranda Huskies",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Gatineau Olympiques",
+      "away_team": "Rouyn-Noranda Huskies",
+      "market_odds": {
+        "home": 1.9,
+        "draw": 4.21,
+        "away": 3.11,
+        "implied_prob_pct": {
+          "home": 48.5,
+          "draw": 21.9,
+          "away": 29.6
+        }
+      },
+      "selection": "Gatineau Olympiques",
+      "odds": 1.9,
+      "model_prob_pct": 51.5,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Rimouski Oceanic vs Chicoutimi Sagueneens",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Rimouski Oceanic",
+      "away_team": "Chicoutimi Sagueneens",
+      "market_odds": {
+        "home": 2.21,
+        "draw": 4.32,
+        "away": 2.49,
+        "implied_prob_pct": {
+          "home": 41.7,
+          "draw": 21.3,
+          "away": 37
+        }
+      },
+      "selection": "Rimouski Oceanic",
+      "odds": 2.21,
+      "model_prob_pct": 36.3,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Shawinigan Cataractes vs Quebec Remparts",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Shawinigan Cataractes",
+      "away_team": "Quebec Remparts",
+      "market_odds": {
+        "home": 3.16,
+        "draw": 4.52,
+        "away": 1.83,
+        "implied_prob_pct": {
+          "home": 29.2,
+          "draw": 20.4,
+          "away": 50.4
+        }
+      },
+      "selection": "Quebec Remparts",
+      "odds": 1.83,
+      "model_prob_pct": 61.8,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Sherbrooke Phoenix vs Victoriaville Tigres",
+      "league": "QMJHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Sherbrooke Phoenix",
+      "away_team": "Victoriaville Tigres",
+      "market_odds": {
+        "home": 1.8,
+        "draw": 4.51,
+        "away": 3.26,
+        "implied_prob_pct": {
+          "home": 51.2,
+          "draw": 20.5,
+          "away": 28.3
+        }
+      },
+      "selection": "Sherbrooke Phoenix",
+      "odds": 1.8,
+      "model_prob_pct": 51.8,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Savannah Ghost Pirates vs South Carolina Stingrays",
+      "league": "ECHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Savannah Ghost Pirates",
+      "away_team": "South Carolina Stingrays",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Trois-Rivières Lions vs Reading Royals",
+      "league": "ECHL",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Trois-Rivières Lions",
+      "away_team": "Reading Royals",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Detroit Clutch vs Toronto Sceptres",
+      "league": "PWHL Women",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
+      "status": "prematch",
+      "home_team": "Detroit Clutch",
+      "away_team": "Toronto Sceptres",
+      "market_odds": {
+        "home": 2.07,
+        "draw": 3.81,
+        "away": 2.84,
+        "implied_prob_pct": {
+          "home": 44,
+          "draw": 23.9,
+          "away": 32.1
+        }
+      },
+      "selection": "Toronto Sceptres",
+      "odds": 2.84,
+      "model_prob_pct": 31.9,
+      "model_pick": "away",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Muskegon Lumberjacks vs Youngstown Phantoms",
+      "league": "USHL",
+      "kickoff_utc": "2026-12-29T00:10:00Z",
+      "status": "prematch",
+      "home_team": "Muskegon Lumberjacks",
+      "away_team": "Youngstown Phantoms",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Omaha Lancers vs Tri-City Storm",
+      "league": "USHL",
+      "kickoff_utc": "2026-12-29T01:05:00Z",
+      "status": "prematch",
+      "home_team": "Omaha Lancers",
+      "away_team": "Tri-City Storm",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "hockey",
+      "event": "Sioux Falls Stampede vs Fargo Force",
+      "league": "USHL",
+      "kickoff_utc": "2026-12-29T01:05:00Z",
+      "status": "prematch",
+      "home_team": "Sioux Falls Stampede",
+      "away_team": "Fargo Force",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "baseball",
+      "event": "Charros de Jalisco vs Águilas de Mexicali",
+      "league": "LMP",
+      "kickoff_utc": "2026-12-29T01:30:00Z",
+      "status": "prematch",
+      "home_team": "Charros de Jalisco",
+      "away_team": "Águilas de Mexicali",
+      "market_odds": {
+        "home": 2.22,
+        "draw": null,
+        "away": 1.59,
+        "implied_prob_pct": {
+          "home": 41.7,
           "draw": null,
-          "away": 55
+          "away": 58.3
+        }
+      },
+      "selection": "Charros de Jalisco",
+      "odds": 2.22,
+      "model_prob_pct": 49.4,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "baseball",
+      "event": "Tomateros de Culiacán vs Mayos de Navojoa",
+      "league": "LMP",
+      "kickoff_utc": "2026-12-29T02:05:00Z",
+      "status": "prematch",
+      "home_team": "Tomateros de Culiacán",
+      "away_team": "Mayos de Navojoa",
+      "market_odds": {
+        "home": 1.57,
+        "draw": null,
+        "away": 2.28,
+        "implied_prob_pct": {
+          "home": 59.2,
+          "draw": null,
+          "away": 40.8
+        }
+      },
+      "selection": "Tomateros de Culiacán",
+      "odds": 1.57,
+      "model_prob_pct": 57.5,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "baseball",
+      "event": "Yaquis de Obregón vs Venados de Mazatlán",
+      "league": "LMP",
+      "kickoff_utc": "2026-12-29T02:10:00Z",
+      "status": "prematch",
+      "home_team": "Yaquis de Obregón",
+      "away_team": "Venados de Mazatlán",
+      "market_odds": {
+        "home": 1.6,
+        "draw": null,
+        "away": 2.2,
+        "implied_prob_pct": {
+          "home": 57.9,
+          "draw": null,
+          "away": 42.1
+        }
+      },
+      "selection": "Yaquis de Obregón",
+      "odds": 1.6,
+      "model_prob_pct": 56.4,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "baseball",
+      "event": "Algodoneros de Guasave vs Cañeros de Los Mochis",
+      "league": "LMP",
+      "kickoff_utc": "2026-12-29T02:30:00Z",
+      "status": "prematch",
+      "home_team": "Algodoneros de Guasave",
+      "away_team": "Cañeros de Los Mochis",
+      "market_odds": {
+        "home": 1.87,
+        "draw": null,
+        "away": 1.82,
+        "implied_prob_pct": {
+          "home": 49.3,
+          "draw": null,
+          "away": 50.7
+        }
+      },
+      "selection": "Algodoneros de Guasave",
+      "odds": 1.87,
+      "model_prob_pct": 51.9,
+      "model_pick": "home",
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "baseball",
+      "event": "Naranjeros de Hermosillo vs Jaguares de Nayarit",
+      "league": "LMP",
+      "kickoff_utc": "2026-12-29T02:30:00Z",
+      "status": "prematch",
+      "home_team": "Naranjeros de Hermosillo",
+      "away_team": "Jaguares de Nayarit",
+      "market_odds": {
+        "home": 1.46,
+        "draw": null,
+        "away": 2.52,
+        "implied_prob_pct": {
+          "home": 63.3,
+          "draw": null,
+          "away": 36.7
         }
       },
       "selection": "Naranjeros de Hermosillo",
-      "odds": 1.68,
-      "model_prob_pct": 54.5,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Venados de Mazatlán vs Algodoneros de Guasave",
-      "league": "LMP",
-      "kickoff_utc": "2026-12-28T00:00:00Z",
-      "status": "prematch",
-      "home_team": "Venados de Mazatlán",
-      "away_team": "Algodoneros de Guasave",
-      "market_odds": {
-        "home": 2.07,
-        "draw": null,
-        "away": 1.68,
-        "implied_prob_pct": {
-          "home": 44.8,
-          "draw": null,
-          "away": 55.2
-        }
-      },
-      "selection": "Venados de Mazatlán",
-      "odds": 2.07,
-      "model_prob_pct": 47.8,
+      "odds": 1.46,
+      "model_prob_pct": 61.3,
       "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Caribes de Anzoátegui vs Bravos de Margarita",
-      "league": "Venezuelan LVBP",
-      "kickoff_utc": "2026-12-27T20:00:00Z",
-      "status": "prematch",
-      "home_team": "Caribes de Anzoátegui",
-      "away_team": "Bravos de Margarita",
-      "market_odds": {
-        "home": 1.64,
-        "draw": null,
-        "away": 2.13,
-        "implied_prob_pct": {
-          "home": 56.5,
-          "draw": null,
-          "away": 43.5
-        }
-      },
-      "selection": "Caribes de Anzoátegui",
-      "odds": 1.64,
-      "model_prob_pct": 56.7,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Criollos de Caguas vs Gigantes de Carolina",
-      "league": "LBPRC",
-      "kickoff_utc": "2026-12-27T20:21:00Z",
-      "status": "prematch",
-      "home_team": "Criollos de Caguas",
-      "away_team": "Gigantes de Carolina",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Indios de Mayagüez vs Leones de Ponce",
-      "league": "LBPRC",
-      "kickoff_utc": "2026-12-27T20:21:00Z",
-      "status": "prematch",
-      "home_team": "Indios de Mayagüez",
-      "away_team": "Leones de Ponce",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Senadores de San Juan vs Cangrejeros de Santurce",
-      "league": "LBPRC",
-      "kickoff_utc": "2026-12-27T20:21:00Z",
-      "status": "prematch",
-      "home_team": "Senadores de San Juan",
-      "away_team": "Cangrejeros de Santurce",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Caimanes de Barranquilla vs Vaqueros de Montería",
-      "league": "Colombian LPB Baseball",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
-      "status": "prematch",
-      "home_team": "Caimanes de Barranquilla",
-      "away_team": "Vaqueros de Montería",
-      "market_odds": {},
-      "selection": null,
-      "odds": null,
-      "model_prob_pct": null,
-      "model_pick": null,
       "source": "Live2Sport"
     },
     {
       "sport": "baseball",
       "event": "Toros de Sincelejo vs Tigres de Cartagena",
       "league": "Colombian LPB Baseball",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
+      "kickoff_utc": "2026-12-28T21:00:00Z",
       "status": "prematch",
       "home_team": "Toros de Sincelejo",
       "away_team": "Tigres de Cartagena",
@@ -2539,108 +2626,36 @@
     },
     {
       "sport": "baseball",
-      "event": "Estrellas Orientales vs Águilas Cibaeñas",
+      "event": "Leones del Escogido vs Estrellas Orientales",
       "league": "LIDOM",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
+      "kickoff_utc": "2026-12-28T23:15:00Z",
       "status": "prematch",
-      "home_team": "Estrellas Orientales",
-      "away_team": "Águilas Cibaeñas",
+      "home_team": "Leones del Escogido",
+      "away_team": "Estrellas Orientales",
       "market_odds": {
-        "home": 1.72,
+        "home": 1.99,
         "draw": null,
-        "away": 1.98,
+        "away": 1.71,
         "implied_prob_pct": {
-          "home": 53.5,
+          "home": 46.2,
           "draw": null,
-          "away": 46.5
+          "away": 53.8
         }
       },
-      "selection": "Águilas Cibaeñas",
-      "odds": 1.98,
-      "model_prob_pct": 45.3,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Tigres del Licey vs Leones del Escogido",
-      "league": "LIDOM",
-      "kickoff_utc": "2026-12-27T21:00:00Z",
-      "status": "prematch",
-      "home_team": "Tigres del Licey",
-      "away_team": "Leones del Escogido",
-      "market_odds": {
-        "home": 1.69,
-        "draw": null,
-        "away": 2.03,
-        "implied_prob_pct": {
-          "home": 54.6,
-          "draw": null,
-          "away": 45.4
-        }
-      },
-      "selection": "Tigres del Licey",
-      "odds": 1.69,
-      "model_prob_pct": 53.7,
+      "selection": "Leones del Escogido",
+      "odds": 1.99,
+      "model_prob_pct": 49.4,
       "model_pick": "home",
       "source": "Live2Sport"
     },
     {
       "sport": "baseball",
-      "event": "Cardenales de Lara vs Tiburones de La Guaira",
-      "league": "Venezuelan LVBP",
-      "kickoff_utc": "2026-12-27T21:30:00Z",
+      "event": "Cangrejeros de Santurce vs Indios de Mayagüez",
+      "league": "LBPRC",
+      "kickoff_utc": "2026-12-28T23:21:00Z",
       "status": "prematch",
-      "home_team": "Cardenales de Lara",
-      "away_team": "Tiburones de La Guaira",
-      "market_odds": {
-        "home": 1.64,
-        "draw": null,
-        "away": 2.12,
-        "implied_prob_pct": {
-          "home": 56.4,
-          "draw": null,
-          "away": 43.6
-        }
-      },
-      "selection": "Cardenales de Lara",
-      "odds": 1.64,
-      "model_prob_pct": 55.8,
-      "model_pick": "home",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Navegantes del Magallanes vs Tigres de Aragua",
-      "league": "Venezuelan LVBP",
-      "kickoff_utc": "2026-12-27T21:30:00Z",
-      "status": "prematch",
-      "home_team": "Navegantes del Magallanes",
-      "away_team": "Tigres de Aragua",
-      "market_odds": {
-        "home": 1.87,
-        "draw": null,
-        "away": 1.81,
-        "implied_prob_pct": {
-          "home": 49.2,
-          "draw": null,
-          "away": 50.8
-        }
-      },
-      "selection": "Tigres de Aragua",
-      "odds": 1.81,
-      "model_prob_pct": 49.2,
-      "model_pick": "away",
-      "source": "Live2Sport"
-    },
-    {
-      "sport": "baseball",
-      "event": "Águilas del Zulia vs Leones del Caracas",
-      "league": "Venezuelan LVBP",
-      "kickoff_utc": "2026-12-27T21:30:00Z",
-      "status": "prematch",
-      "home_team": "Águilas del Zulia",
-      "away_team": "Leones del Caracas",
+      "home_team": "Cangrejeros de Santurce",
+      "away_team": "Indios de Mayagüez",
       "market_odds": {},
       "selection": null,
       "odds": null,
@@ -2650,36 +2665,66 @@
     },
     {
       "sport": "baseball",
-      "event": "Caribes de Anzoátegui vs Bravos de Margarita",
-      "league": "Venezuelan LVBP",
-      "kickoff_utc": "2026-12-27T22:30:00Z",
+      "event": "Gigantes de Carolina vs Senadores de San Juan",
+      "league": "LBPRC",
+      "kickoff_utc": "2026-12-28T23:21:00Z",
       "status": "prematch",
-      "home_team": "Caribes de Anzoátegui",
-      "away_team": "Bravos de Margarita",
+      "home_team": "Gigantes de Carolina",
+      "away_team": "Senadores de San Juan",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "baseball",
+      "event": "Leones de Ponce vs Criollos de Caguas",
+      "league": "LBPRC",
+      "kickoff_utc": "2026-12-28T23:21:00Z",
+      "status": "prematch",
+      "home_team": "Leones de Ponce",
+      "away_team": "Criollos de Caguas",
+      "market_odds": {},
+      "selection": null,
+      "odds": null,
+      "model_prob_pct": null,
+      "model_pick": null,
+      "source": "Live2Sport"
+    },
+    {
+      "sport": "baseball",
+      "event": "Águilas Cibaeñas vs Tigres del Licey",
+      "league": "LIDOM",
+      "kickoff_utc": "2026-12-28T23:30:00Z",
+      "status": "prematch",
+      "home_team": "Águilas Cibaeñas",
+      "away_team": "Tigres del Licey",
       "market_odds": {
-        "home": 1.63,
+        "home": 1.86,
         "draw": null,
-        "away": 2.12,
+        "away": 1.8,
         "implied_prob_pct": {
-          "home": 56.5,
+          "home": 49.2,
           "draw": null,
-          "away": 43.5
+          "away": 50.8
         }
       },
-      "selection": "Bravos de Margarita",
-      "odds": 2.12,
-      "model_prob_pct": 44.5,
+      "selection": "Tigres del Licey",
+      "odds": 1.8,
+      "model_prob_pct": 48.2,
       "model_pick": "away",
       "source": "Live2Sport"
     },
     {
       "sport": "baseball",
-      "event": "Perth Heat vs Adelaide Giants",
-      "league": "Australian ABL",
-      "kickoff_utc": "2026-12-28T03:00:00Z",
+      "event": "Leones de Montería vs Vaqueros de Montería",
+      "league": "Colombian LPB Baseball",
+      "kickoff_utc": "2026-12-29T00:00:00Z",
       "status": "prematch",
-      "home_team": "Perth Heat",
-      "away_team": "Adelaide Giants",
+      "home_team": "Leones de Montería",
+      "away_team": "Vaqueros de Montería",
       "market_odds": {},
       "selection": null,
       "odds": null,
@@ -2695,27 +2740,11 @@
     "legs": [],
     "candidate_watchlist": [
       {
-        "sport": "basketball",
-        "event": "Orlando Magic vs Milwaukee Bucks",
-        "selection": "Orlando Magic",
-        "odds": 1.31,
-        "model_prob_pct": 71.9,
-        "why": "Ranked by the provider's model probability and available market price only. This is a lead for further research, not a recommendation or verified Sportsbet quote."
-      },
-      {
-        "sport": "basketball",
-        "event": "Houston Rockets vs Oklahoma City Thunder",
-        "selection": "Houston Rockets",
-        "odds": 1.08,
-        "model_prob_pct": 70.2,
-        "why": "Ranked by the provider's model probability and available market price only. This is a lead for further research, not a recommendation or verified Sportsbet quote."
-      },
-      {
-        "sport": "soccer",
-        "event": "Montego Bay United vs Racing United",
-        "selection": "Montego Bay United",
-        "odds": 1.28,
-        "model_prob_pct": 69.9,
+        "sport": "cricket",
+        "event": "Punjab vs Rajasthan",
+        "selection": "Punjab",
+        "odds": 1.36,
+        "model_prob_pct": 69.7,
         "why": "Ranked by the provider's model probability and available market price only. This is a lead for further research, not a recommendation or verified Sportsbet quote."
       }
     ]
